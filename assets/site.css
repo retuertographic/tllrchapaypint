@@ -337,10 +337,6 @@ header.scrolled .burger span{background:var(--ink);}
 }
 .price-card h3{font-family:'Sora',sans-serif;font-size:1.12rem;font-weight:600;margin-bottom:6px;}
 .price-card .who{color:var(--text-soft);font-size:.85rem;line-height:1.55;margin-bottom:22px;min-height:2.6em;}
-.price-card .amount{display:flex;align-items:baseline;gap:5px;margin-bottom:6px;}
-.price-card .amount b{font-family:'Sora',sans-serif;font-size:2.6rem;font-weight:700;line-height:1;letter-spacing:-.03em;}
-.price-card .amount span{color:var(--text-soft);font-size:.9rem;font-weight:500;}
-.price-card .per{color:var(--text-soft);font-size:.79rem;margin-bottom:26px;}
 .price-card ul{display:flex;flex-direction:column;gap:12px;margin-bottom:30px;flex:1;}
 .price-card li{display:flex;gap:11px;align-items:flex-start;font-size:.89rem;line-height:1.55;color:var(--ink);}
 .price-card li .chk{width:18px;height:18px;flex:none;border-radius:50%;background:var(--red-soft);display:flex;align-items:center;justify-content:center;margin-top:1px;}

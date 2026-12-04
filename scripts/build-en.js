@@ -28,7 +28,6 @@ const META = {
   ogTitle: 'Taller de Chapa y Pintura · From claim to handover, the whole shop on one screen',
   ogDescription: 'Digital check-in with e-signature, damage on the vehicle diagram, live tracking and a customer portal. Flat fee per shop, no per-user cost.',
   ldDescription: 'End-to-end management software for body shops: digital check-in with e-signature, damage assessment, live tracking, courtesy vehicles and handover.',
-  ldOffer: 'Monthly subscription per shop, unlimited users',
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -65,7 +64,6 @@ swap('<meta property="og:url" content="' + SITE + '/">', '<meta property="og:url
 swap('<meta property="og:locale" content="es_ES">\n<meta property="og:locale:alternate" content="en_GB">',
      '<meta property="og:locale" content="en_GB">\n<meta property="og:locale:alternate" content="es_ES">');
 html = html.replace(/("description":")[^"]*(")/, '$1' + META.ldDescription + '$2');
-html = html.replace(/("@type":"Offer"[^}]*"description":")[^"]*"/, '$1' + META.ldOffer + '"');
 swap('"operatingSystem":"Web",', '"operatingSystem":"Web",\n  "inLanguage":"en",');
 
 /* Rutas: la página vive un nivel más abajo. */
