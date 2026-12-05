@@ -49,6 +49,12 @@ html = html.replace(/<[^>]*data-i18n-ph="([^"]+)"[^>]*>/g, (tag, key) => {
   return tag.replace(/placeholder="[^"]*"/, 'placeholder="' + escAttr(EN[key]) + '"');
 });
 
+/* Textos alternativos de imágenes. */
+html = html.replace(/<[^>]*data-i18n-alt="([^"]+)"[^>]*>/g, (tag, key) => {
+  if (EN[key] === undefined) { missing.add(key); return tag; }
+  return tag.replace(/\salt="[^"]*"/, ' alt="' + escAttr(EN[key]) + '"');
+});
+
 const swap = (from, to) => {
   if (!html.includes(from)) throw new Error('No encuentro en index.html: ' + from);
   html = html.split(from).join(to);
@@ -67,7 +73,7 @@ html = html.replace(/("description":")[^"]*(")/, '$1' + META.ldDescription + '$2
 swap('"operatingSystem":"Web",', '"operatingSystem":"Web",\n  "inLanguage":"en",');
 
 /* Rutas: la página vive un nivel más abajo. */
-html = html.replace(/(href|src)="assets\//g, '$1="../assets/');
+html = html.replace(/(href|src|srcset)="assets\//g, '$1="../assets/');
 
 /* Idioma fijo y equivalencias con la versión española. */
 swap('<body data-lang-lock="es" data-lang-alt="en/" data-thanks="gracias/">',
