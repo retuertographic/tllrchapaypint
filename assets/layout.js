@@ -19,8 +19,14 @@
   'use strict';
 
   var LAYOUT = {
-    header: `<header id="site-header">
-  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+    header: `<a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
+<div class="topbar">
+  <div class="wrap">
+    <span data-i18n="topbar_l">Software de gestión para talleres de chapa y pintura</span>
+    <span class="topbar-r"><a data-cfg-email href="mailto:">info@tallerdechapaypintura.es</a><span data-i18n="topbar_r">Sin permanencia · Datos en la UE</span></span>
+  </div>
+</div>
+<header id="site-header">
   <div class="wrap">
     <nav aria-label="Navegación principal" data-i18n-aria="aria_nav">
       <a class="brand" href="#top">

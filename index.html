@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Software de gestión para talleres de chapa y pintura</title>
 <meta name="description" content="Gestiona tu taller de chapa y pintura: recepción con firma digital, daños sobre esquema, fotos, seguimiento en tiempo real y cortesía. Cuota plana por taller.">
-<meta name="theme-color" content="#151A21">
+<meta name="theme-color" content="#0C2E1E">
 <link rel="canonical" href="https://www.tallerdechapaypintura.com/">
 <link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/">
 <link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/">
@@ -22,8 +22,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23C62828'/%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' transform='translate(0.6 0.6) scale(0.95)'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%237EC242'/%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%230C2E1E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' transform='translate(5 5) scale(0.58)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
 
 <script type="application/ld+json">
@@ -46,110 +46,115 @@
 
 <!-- ======================= HERO ======================= -->
 <section class="hero" id="top">
+  <span class="hero-ring" aria-hidden="true"></span>
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <span class="hero-tag" data-i18n="hero_tag">Gestión integral del taller</span>
+        <span class="kicker" data-i18n="hero_tag">Gestión integral del taller</span>
         <h1>
           <span data-i18n="hero_h1a">Del parte a la entrega,</span>
           <span class="accent" data-i18n="hero_h1b">todo el taller en una pantalla</span>
         </h1>
         <p class="lead" data-i18n="hero_lead">Recepción con firma digital, daños sobre el esquema del vehículo, fotos y vídeos, seguimiento en tiempo real, vehículos de cortesía y entrega. Un solo sistema, sin papeles sueltos ni llamadas para preguntar «¿cómo va lo mío?».</p>
         <div class="hero-ctas">
-          <a href="#contacto" class="btn amber" data-i18n="hero_cta1">Solicitar una demo</a>
-          <a href="#como-funciona" class="btn outline" data-i18n="hero_cta2">Ver cómo funciona</a>
+          <a href="#contacto" class="btn" data-i18n="hero_cta1">Solicitar una demo</a>
+          <a href="#como-funciona" class="play-link"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span><span data-i18n="hero_cta2">Ver cómo funciona</span></a>
         </div>
         <p class="hero-note" data-i18n="hero_note">Sin permanencia · Alta en menos de una semana · Tus datos en la UE</p>
-
-        <div class="hero-stats">
-          <div class="st"><strong data-i18n="stat1_v">30%</strong><span data-i18n="stat1_l">Menos tiempo de reparación</span></div>
-          <div class="st"><strong data-i18n="stat2_v">24/7</strong><span data-i18n="stat2_l">Seguimiento en tiempo real para el cliente</span></div>
-          <div class="st"><strong data-i18n="stat3_v">100%</strong><span data-i18n="stat3_l">Recepciones con firma digital</span></div>
-        </div>
       </div>
 
-      <!-- Representación del panel de la aplicación -->
-      <div class="hero-mock" aria-hidden="true">
-        <div class="mock-bar">
-          <i></i><i></i><i></i>
-          <span class="mock-url">app.tallerdechapaypintura.com</span>
+      <!-- Representación de la aplicación -->
+      <div class="hero-cards">
+        <div class="hc hc-damage">
+          <span class="hc-title" data-i18n="hc_damage">Esquema de daños</span>
+          <svg viewBox="0 0 200 100" role="img" aria-label="Esquema de un coche con dos daños marcados"><path d="M20 70 Q22 48 52 44 L72 26 Q100 18 130 26 L152 44 Q180 48 182 70 Z" fill="#ECF1F5" stroke="#0C2E1E" stroke-width="2"/><circle cx="58" cy="76" r="12" fill="#0C2E1E"/><circle cx="146" cy="76" r="12" fill="#0C2E1E"/><circle cx="160" cy="54" r="9" fill="#E8590C" opacity=".85"/><circle cx="96" cy="36" r="7" fill="#C9A227" opacity=".9"/></svg>
+          <ul class="hc-legend">
+            <li><span class="dot orange"></span><span data-i18n="hc_d1">Golpe · aleta trasera</span></li>
+            <li><span class="dot gold"></span><span data-i18n="hc_d2">Rayón · techo</span></li>
+          </ul>
+          <p class="hc-signed"><b data-i18n="hc_signed">Parte firmado</b> <span data-i18n="hc_signed_t">· lun 9:42</span></p>
         </div>
-        <div class="mock-screen">
-          <div class="mock-row">
-            <h4 data-i18n="mock_title">Reparaciones activas</h4>
-            <span class="mock-pill" data-i18n="mock_pill">En tiempo real</span>
-          </div>
-          <div class="mock-kpis">
-            <div class="mock-kpi"><b data-i18n="mock_k1">18</b><span data-i18n="mock_k1l">Activas</span></div>
-            <div class="mock-kpi"><b data-i18n="mock_k2">4,2 d</b><span data-i18n="mock_k2l">Media</span></div>
-            <div class="mock-kpi"><b data-i18n="mock_k3">96%</b><span data-i18n="mock_k3l">A tiempo</span></div>
-          </div>
-          <div class="mock-list">
-            <div class="mock-item">
-              <span class="veh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17l-1-5 2-5h10l2 5-1 5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
-              <span class="meta"><b data-i18n="mock_i1">1234 ABC · Golf VII</b><span data-i18n="mock_i1s">Cabina de pintura</span></span>
-              <span class="prog"><i style="width:68%"></i></span>
-            </div>
-            <div class="mock-item">
-              <span class="veh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17l-1-5 2-5h10l2 5-1 5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
-              <span class="meta"><b data-i18n="mock_i2">5678 DEF · Ibiza</b><span data-i18n="mock_i2s">Esperando pieza</span></span>
-              <span class="prog"><i style="width:35%"></i></span>
-            </div>
-            <div class="mock-item">
-              <span class="veh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17l-1-5 2-5h10l2 5-1 5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
-              <span class="meta"><b data-i18n="mock_i3">9012 GHI · Kadjar</b><span data-i18n="mock_i3s">Listo para entrega</span></span>
-              <span class="prog"><i style="width:100%"></i></span>
-            </div>
-          </div>
+        <div class="hc hc-portal">
+          <span class="hc-small" data-i18n="hc_portal">Portal del cliente</span>
+          <b class="hc-big" data-i18n="hc_portal_v">En cabina de pintura</b>
+          <span class="hc-small" data-i18n="hc_portal_s">Entrega estimada: jueves</span>
+        </div>
+        <div class="hc hc-ai">
+          <span class="hc-small" data-i18n="hc_ai">Asistente de IA</span>
+          <b class="hc-q" data-i18n="hc_ai_q">«¿Cómo va el 1234 ABC?»</b>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ======================= FRANJA DE VALOR ======================= -->
-<section class="valuestrip">
+<!-- ======================= CIFRAS ======================= -->
+<section class="stats-wrap" aria-label="Cifras">
   <div class="wrap">
-    <span class="vs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><span data-i18n="vs1">Multiempresa y marca propia</span></span>
-    <span class="vs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span data-i18n="vs2">Cuota plana por taller</span></span>
-    <span class="vs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6 4.6 1.9-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg><span data-i18n="vs3">IA incluida, no como extra</span></span>
-    <span class="vs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8.4-8 9.5-4.8-1.1-8-5-8-9.5V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="vs4">Cumple RGPD</span></span>
+    <div class="stats">
+      <div class="st"><strong data-i18n="stat1_v">30%</strong><span data-i18n="stat1_l">Menos tiempo de reparación</span></div>
+      <div class="st"><strong data-i18n="stat2_v">24/7</strong><span data-i18n="stat2_l">Seguimiento en tiempo real para el cliente</span></div>
+      <div class="st"><strong data-i18n="stat3_v">100%</strong><span data-i18n="stat3_l">Recepciones con firma digital</span></div>
+      <div class="st"><strong data-i18n="stat4_v">0 €</strong><span data-i18n="stat4_l">por usuario adicional</span></div>
+    </div>
   </div>
 </section>
 
-<!-- ======================= EL PROBLEMA ======================= -->
-<section class="intro">
+<!-- ======================= QUÉ ES ======================= -->
+<section class="intro" id="que-es">
   <div class="wrap">
     <div class="intro-grid">
-      <div class="intro-text">
-        <span class="eyebrow" data-i18n="intro_eyebrow">El día a día del taller</span>
-        <h2 class="section-title"><span data-i18n="intro_t1">El problema no es reparar.</span> <span class="accent" data-i18n="intro_t2">Es todo lo que hay alrededor.</span></h2>
-        <p data-i18n="intro_p1">Partes en papel que se pierden, fotos del daño repartidas por varios móviles, un cliente que llama tres veces para saber si su coche está listo y un vehículo de cortesía que nadie sabe quién tiene.</p>
-        <p data-i18n="intro_p2">Taller de Chapa y Pintura ordena ese ciclo completo en un único sistema: cada vehículo tiene su ficha, su firma, sus daños, sus fotos y su estado — y el cliente lo ve solo, sin llamar.</p>
-        <div class="intro-badge">
+      <div class="intro-visual">
+        <div class="iv-main">
           <strong data-i18n="intro_badge_v">30%</strong>
           <span data-i18n="intro_badge_l">menos tiempo de reparación al ordenar el ciclo completo</span>
         </div>
+        <ul class="iv-list">
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="vs1">Multiempresa y marca propia</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="vs2">Cuota plana por taller</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="vs3">IA incluida, no como extra</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="vs4">Cumple RGPD</span></li>
+        </ul>
+        <div class="iv-pill" data-i18n="intro_card">Portal y asistente de IA incluidos</div>
       </div>
 
-      <ul class="pain-list">
-        <li class="pain">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
-          <span><b data-i18n="pain1_t">Recepciones en papel</b><span data-i18n="pain1_p">Partes que se rellenan a mano, se archivan mal y no sirven si hay una reclamación.</span></span>
-        </li>
-        <li class="pain">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
-          <span><b data-i18n="pain2_t">Daños sin prueba</b><span data-i18n="pain2_p">Fotos del antes y el después dispersas en móviles y WhatsApp, sin trazabilidad.</span></span>
-        </li>
-        <li class="pain">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-          <span><b data-i18n="pain3_t">El teléfono no para</b><span data-i18n="pain3_p">Llamadas constantes preguntando por el estado de la reparación.</span></span>
-        </li>
-        <li class="pain">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l-1-5 2-5h10l2 5-1 5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
-          <span><b data-i18n="pain4_t">Cortesía descontrolada</b><span data-i18n="pain4_p">Vehículos de sustitución asignados sin registro de quién los tiene ni desde cuándo.</span></span>
-        </li>
-      </ul>
+      <div class="intro-text">
+        <span class="kicker dark" data-i18n="intro_eyebrow">El día a día del taller</span>
+        <h2 class="section-title"><span data-i18n="intro_t1">El problema no es reparar.</span> <span data-i18n="intro_t2">Es todo lo que hay alrededor.</span></h2>
+
+        <div class="tabs" role="tablist" aria-label="Qué es">
+          <button type="button" class="tab" role="tab" id="tab-problem" aria-controls="panel-problem" aria-selected="true" data-i18n="tab_problem">El problema</button>
+          <button type="button" class="tab" role="tab" id="tab-solution" aria-controls="panel-solution" aria-selected="false" tabindex="-1" data-i18n="tab_solution">La solución</button>
+          <button type="button" class="tab" role="tab" id="tab-who" aria-controls="panel-who" aria-selected="false" tabindex="-1" data-i18n="tab_who">Para quién</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-problem" aria-labelledby="tab-problem">
+          <p data-i18n="intro_p1">Partes en papel que se pierden, fotos del daño repartidas por varios móviles, un cliente que llama tres veces para saber si su coche está listo y un vehículo de cortesía que nadie sabe quién tiene.</p>
+          <ul class="pain-list">
+            <li><b data-i18n="pain1_t">Recepciones en papel</b><span data-i18n="pain1_p">Partes que se rellenan a mano, se archivan mal y no sirven si hay una reclamación.</span></li>
+            <li><b data-i18n="pain2_t">Daños sin prueba</b><span data-i18n="pain2_p">Fotos del antes y el después dispersas en móviles y WhatsApp, sin trazabilidad.</span></li>
+            <li><b data-i18n="pain3_t">El teléfono no para</b><span data-i18n="pain3_p">Llamadas constantes preguntando por el estado de la reparación.</span></li>
+            <li><b data-i18n="pain4_t">Cortesía descontrolada</b><span data-i18n="pain4_p">Vehículos de sustitución asignados sin registro de quién los tiene ni desde cuándo.</span></li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-solution" aria-labelledby="tab-solution" hidden>
+          <p data-i18n="intro_p2">Taller de Chapa y Pintura ordena ese ciclo completo en un único sistema: cada vehículo tiene su ficha, su firma, sus daños, sus fotos y su estado — y el cliente lo ve solo, sin llamar.</p>
+          <ul class="check-list">
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="f1_t">Recepción con firma digital</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="f2_t">Daños sobre el esquema</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="f6_t">Portal del cliente</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="f8_t">Entrega y cierre</span></li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-who" aria-labelledby="tab-who" hidden>
+          <p data-i18n="who_p">Talleres independientes y grupos de chapa y pintura que quieren dejar de perder tiempo en papeles y llamadas. No hace falta ningún conocimiento técnico.</p>
+          <ul class="check-list one">
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="p1_w">Talleres independientes de una sola sede.</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="p2_w">Talleres en crecimiento que quieren que el cliente no llame.</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span data-i18n="p3_w">Grupos multi-taller y concesionarios multi-marca.</span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -165,42 +170,42 @@
 
     <div class="feat-grid">
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 3 2"/><path d="M12 3v8"/><path d="m8.5 7.5 3.5-4 3.5 4"/></svg></span>
+        <span class="num" aria-hidden="true">1</span>
         <h3 data-i18n="f1_t">Recepción con firma digital</h3>
         <p data-i18n="f1_p">El cliente firma en tablet o móvil. El parte queda sellado, con fecha y guardado en la ficha del vehículo.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l-1-5 2-5h10l2 5-1 5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M13 8.5 11 12"/></svg></span>
+        <span class="num" aria-hidden="true">2</span>
         <h3 data-i18n="f2_t">Daños sobre el esquema</h3>
         <p data-i18n="f2_p">Marca golpes, rayones y deformaciones sobre un esquema visual del vehículo. Tipo, zona y gravedad, en segundos.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 11 6-3v8l-6-3z"/></svg></span>
+        <span class="num" aria-hidden="true">3</span>
         <h3 data-i18n="f3_t">Fotos y vídeos</h3>
         <p data-i18n="f3_p">Documenta el estado de entrada y cada fase de la reparación. Todo queda asociado a la orden, no a un móvil.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <span class="num" aria-hidden="true">4</span>
         <h3 data-i18n="f4_t">Seguimiento de estado</h3>
         <p data-i18n="f4_p">Cada reparación avanza por fases visibles para todo el taller: peritaje, chapa, pintura, montaje, control.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h11M4 16l-.8-4 1.6-4h8l1.6 4-.8 4"/><circle cx="6" cy="16.5" r="1.5"/><circle cx="12" cy="16.5" r="1.5"/><path d="M17 8h4v8h-3"/><path d="M19 5v3"/></svg></span>
+        <span class="num" aria-hidden="true">5</span>
         <h3 data-i18n="f5_t">Vehículos de cortesía</h3>
         <p data-i18n="f5_p">Flota de sustitución con disponibilidad, asignación a una reparación concreta y registro de entrega y devolución.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M10 18h4"/><path d="M8 7h8M8 10.5h5"/></svg></span>
+        <span class="num" aria-hidden="true">6</span>
         <h3 data-i18n="f6_t">Portal del cliente</h3>
         <p data-i18n="f6_p">Un enlace privado donde el cliente ve el estado, las fotos y la fecha estimada. Sin app, sin registro.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6 4.6 1.9-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/><path d="M18 15l.7 1.8L20.5 18l-1.8.7L18 21l-.7-2.3-1.8-.7 1.8-.7z"/></svg></span>
+        <span class="num" aria-hidden="true">7</span>
         <h3 data-i18n="f7_t">Asistente de IA</h3>
         <p data-i18n="f7_p">Consulta por voz o chat el estado de cualquier vehículo, redacta el parte y resume la orden de trabajo.</p>
       </article>
       <article class="feat-card">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2.5 2.5L16 8"/><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 4v5h-5"/></svg></span>
+        <span class="num" aria-hidden="true">8</span>
         <h3 data-i18n="f8_t">Entrega y cierre</h3>
         <p data-i18n="f8_p">Checklist de entrega, conformidad firmada y expediente completo archivado para futuras reclamaciones.</p>
       </article>
@@ -211,45 +216,48 @@
 <!-- ======================= CÓMO FUNCIONA ======================= -->
 <section class="flow" id="como-funciona">
   <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow" data-i18n="flow_eyebrow">Cómo funciona</span>
-      <h2 class="section-title"><span data-i18n="flow_t1">Seis etapas.</span> <span class="accent" data-i18n="flow_t2">Un solo expediente.</span></h2>
-      <p class="section-lead" data-i18n="flow_lead">El vehículo entra una vez y no se sale del sistema hasta que el cliente firma la entrega.</p>
+    <div class="section-head split">
+      <div>
+        <span class="eyebrow" data-i18n="flow_eyebrow">Cómo funciona</span>
+        <h2 class="section-title"><span data-i18n="flow_t1">Seis etapas.</span> <span class="accent" data-i18n="flow_t2">Un solo expediente.</span></h2>
+        <p class="section-lead" data-i18n="flow_lead">El vehículo entra una vez y no se sale del sistema hasta que el cliente firma la entrega.</p>
+      </div>
+      <a href="#contacto" class="btn" data-i18n="hero_cta1">Solicitar una demo</a>
     </div>
 
     <ol class="flow-grid">
       <li class="step">
-        <span class="num">1</span>
+        <span class="num" aria-hidden="true">01</span>
         <h3 data-i18n="s1_t">Recepción</h3>
         <p data-i18n="s1_p">Alta del vehículo por matrícula, datos del cliente y del seguro. El cliente firma digitalmente el parte de entrada.</p>
         <span class="tagline" data-i18n="s1_tag">Firma digital</span>
       </li>
       <li class="step">
-        <span class="num">2</span>
+        <span class="num" aria-hidden="true">02</span>
         <h3 data-i18n="s2_t">Peritaje de daños</h3>
         <p data-i18n="s2_p">Se marcan los daños sobre el esquema del vehículo y se documentan con fotos y vídeos del estado real de entrada.</p>
         <span class="tagline" data-i18n="s2_tag">Esquema visual</span>
       </li>
       <li class="step">
-        <span class="num">3</span>
+        <span class="num" aria-hidden="true">03</span>
         <h3 data-i18n="s3_t">Cortesía</h3>
         <p data-i18n="s3_p">Si procede, se asigna un vehículo de sustitución desde la flota, con registro de entrega, kilómetros y fecha de devolución.</p>
         <span class="tagline" data-i18n="s3_tag">Flota controlada</span>
       </li>
       <li class="step">
-        <span class="num">4</span>
+        <span class="num" aria-hidden="true">04</span>
         <h3 data-i18n="s4_t">Reparación</h3>
         <p data-i18n="s4_p">El trabajo avanza por fases. Cada cambio de estado y cada foto nueva actualizan el expediente al instante.</p>
         <span class="tagline" data-i18n="s4_tag">Trazabilidad</span>
       </li>
       <li class="step">
-        <span class="num">5</span>
+        <span class="num" aria-hidden="true">05</span>
         <h3 data-i18n="s5_t">El cliente lo ve solo</h3>
         <p data-i18n="s5_p">El portal se actualiza en tiempo real: fase actual, fotos del avance y fecha estimada de entrega. Menos llamadas.</p>
         <span class="tagline" data-i18n="s5_tag">Tiempo real</span>
       </li>
       <li class="step">
-        <span class="num">6</span>
+        <span class="num" aria-hidden="true">06</span>
         <h3 data-i18n="s6_t">Entrega</h3>
         <p data-i18n="s6_p">Checklist final, conformidad del cliente firmada y expediente cerrado con todo el histórico documental.</p>
         <span class="tagline" data-i18n="s6_tag">Expediente cerrado</span>
@@ -259,7 +267,7 @@
 </section>
 
 <!-- ======================= PORTAL + IA ======================= -->
-<section class="dark-section">
+<section class="duo-section">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow" data-i18n="dark_eyebrow">Diferencial</span>
@@ -394,7 +402,7 @@
 <section class="contact" id="contacto">
   <div class="wrap">
     <div class="contact-grid">
-      <div>
+      <div class="contact-info">
         <span class="eyebrow" data-i18n="ct_eyebrow">Contacto</span>
         <h2 class="section-title"><span data-i18n="ct_t1">Te lo enseñamos</span> <span class="accent" data-i18n="ct_t2">en 20 minutos</span></h2>
         <p class="section-lead" data-i18n="ct_lead">Una demo corta, con tu caso concreto encima de la mesa: cuántas entradas tienes al mes, cómo trabajas ahora y qué te está costando más tiempo.</p>
@@ -419,8 +427,8 @@
         </ul>
 
         <div class="quick-actions">
-          <a class="btn ghost" data-cfg-tel href="tel:"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-i18n="ct_call">Llamar ahora</span></a>
-          <a class="btn ghost" data-cfg-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14 3.5 13 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg><span data-i18n="ct_wa">Escribir por WhatsApp</span></a>
+          <a class="btn light" data-cfg-tel href="tel:"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-i18n="ct_call">Llamar ahora</span></a>
+          <a class="btn light" data-cfg-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14 3.5 13 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg><span data-i18n="ct_wa">Escribir por WhatsApp</span></a>
         </div>
 
         <div class="trust-mini">
@@ -501,7 +509,7 @@
           </div>
           <span class="field-error" id="d_consent_err"></span>
 
-          <button type="submit" class="btn amber" data-i18n="form_submit">Enviar solicitud de demo</button>
+          <button type="submit" class="btn" data-i18n="form_submit">Enviar solicitud de demo</button>
           <div class="form-status" id="d_status" role="status" aria-live="polite"></div>
         </form>
       </div>

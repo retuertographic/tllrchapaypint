@@ -13,13 +13,13 @@ sin dependencias externas y despliegue en GitHub Pages.
 ## Estructura
 
 ```
-index.html            Página completa en español (hero, producto, cómo funciona, precios, FAQ, contacto)
+index.html            Página completa en español (hero, cifras, qué es, módulos, proceso, precios, FAQ, contacto)
 en/index.html         La misma página en inglés — GENERADA, no editar a mano (ver abajo)
 gracias/, thank-you/  Páginas de agradecimiento tras enviar el formulario (noindex)
 404.html              Página de error para cualquier URL que no exista
 robots.txt            Permite todo y declara el sitemap
 sitemap.xml           Las dos portadas, con sus equivalencias hreflang
-assets/site.css       Sistema visual completo
+assets/site.css       Sistema visual completo («Verde servicio»: Rubik + Roboto, verde #0C2E1E y lima #7EC242)
 assets/config.js      ← ÚNICO archivo con los datos reales que hay que rellenar
 assets/i18n.js        Todos los textos en español e inglés
 assets/layout.js      Parciales comunes: cabecera, pie, modal legal y botón "arriba"
