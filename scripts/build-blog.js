@@ -1,16 +1,19 @@
 /* ============================================================
-   Genera la sección de novedades a partir de contenido/articulos.json.
+   Genera la sección de novedades en español e inglés a partir de
+   contenido/articulos.json.
 
        node scripts/build-blog.js
 
    Produce:
-     novedades/index.html            índice de artículos
-     novedades/<slug>/index.html     cada artículo
-     sitemap.xml                     portada, /en/, índice y artículos
+     novedades/index.html              índice en español
+     novedades/<slug>/index.html       artículo en español
+     en/news/index.html                índice en inglés
+     en/news/<slug>/index.html         artículo en inglés
+     sitemap.xml                       todas las URL, con sus alternativas
+     llms.txt                          resumen del sitio para asistentes
 
-   Los artículos son solo en español: el blog se dirige al taller
-   español. La portada sigue siendo bilingüe; el enlace a novedades
-   se oculta en la versión inglesa (ver site.css).
+   Cada artículo del JSON lleva los textos españoles en la raíz del
+   objeto y los ingleses bajo la clave "en".
    ============================================================ */
 'use strict';
 
@@ -26,36 +29,87 @@ const { articulos } = JSON.parse(
 
 articulos.sort((a, b) => b.fecha.localeCompare(a.fecha));
 
+const sinTraducir = articulos.filter(a => !a.en).map(a => a.slug);
+if (sinTraducir.length) {
+  console.error('Faltan los textos en inglés de: ' + sinTraducir.join(', '));
+  process.exit(1);
+}
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
 
+/* ---------- Diferencias entre idiomas ---------- */
 const MESES = ['enero','febrero','marzo','abril','mayo','junio',
                'julio','agosto','septiembre','octubre','noviembre','diciembre'];
-function fechaLarga(iso) {
-  const [a, m, d] = iso.split('-').map(Number);
-  return `${d} de ${MESES[m - 1]} de ${a}`;
+
+const L = {
+  es: {
+    lang: 'es', locale: 'es_ES', dir: 'novedades', altDir: 'en/news',
+    seccion: 'Novedades',
+    tituloIndice: 'Novedades · ' + MARCA,
+    h1Indice: 'Cómo funciona cada pieza del sistema',
+    descIndice: 'Cómo funciona cada módulo del software de gestión para talleres de chapa y pintura: recepción digital, peritaje de daños, seguimiento, cortesía, portal del cliente y entrega.',
+    leadIndice: 'Un artículo por módulo, escrito para quien está en el mostrador: qué resuelve, qué queda registrado y qué cambia en el día a día del taller.',
+    descBlog: 'Cómo funciona cada módulo del software, explicado para talleres de chapa y pintura.',
+    lectura: 'min de lectura',
+    seguirLeyendo: 'Seguir leyendo',
+    volver: '← Todas las novedades',
+    ctaIndiceH: '¿Lo vemos sobre tu taller?',
+    ctaIndiceP: 'Te enseñamos en 20 minutos cómo quedaría tu ciclo completo dentro del sistema, con tus propios números.',
+    ctaPostH: 'Verlo funcionando con tus datos',
+    ctaPostP: 'Una demo corta, con tu caso concreto encima de la mesa.',
+    ctaBtn: 'Solicitar una demo',
+    rutaAria: 'Ruta de navegación',
+    fecha: (iso) => { const [a,m,d] = iso.split('-').map(Number); return `${d} de ${MESES[m-1]} de ${a}`; },
+  },
+  en: {
+    lang: 'en', locale: 'en_GB', dir: 'en/news', altDir: 'novedades',
+    seccion: 'News',
+    tituloIndice: 'News · ' + MARCA,
+    h1Indice: 'How each part of the system works',
+    descIndice: 'How each module of the body shop management software works: digital check-in, damage assessment, tracking, courtesy cars, customer portal and handover.',
+    leadIndice: 'One article per module, written for whoever stands at the front desk: what it solves, what gets recorded and what changes day to day.',
+    descBlog: 'How each module of the software works, explained for body shops.',
+    lectura: 'min read',
+    seguirLeyendo: 'Keep reading',
+    volver: '← All news',
+    ctaIndiceH: 'Shall we look at it on your shop?',
+    ctaIndiceP: 'In 20 minutes we show you how your full cycle would look inside the system, using your own numbers.',
+    ctaPostH: 'See it running on your data',
+    ctaPostP: 'A short demo, built around your case.',
+    ctaBtn: 'Book a demo',
+    rutaAria: 'Breadcrumb',
+    fecha: (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB',
+             { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
+  },
+};
+
+/* Textos de un artículo en el idioma pedido. */
+const txt = (a, idioma) => (idioma === 'en' ? a.en : a);
+
+function minutos(a, idioma) {
+  const t = txt(a, idioma).cuerpo.map(b => b.p || b.h2 || (b.ul || []).join(' ')).join(' ');
+  return Math.max(2, Math.round(t.split(/\s+/).length / 200));
 }
 
-/* Minutos de lectura, a 200 palabras por minuto. */
-function minutos(art) {
-  const txt = art.cuerpo.map(b => b.p || b.h2 || (b.ul || []).join(' ')).join(' ');
-  return Math.max(2, Math.round(txt.split(/\s+/).length / 200));
-}
-
-function cuerpoHTML(art) {
-  return art.cuerpo.map(b => {
+function cuerpoHTML(a, idioma) {
+  return txt(a, idioma).cuerpo.map(b => {
     if (b.h2) return `        <h2>${esc(b.h2)}</h2>`;
     if (b.ul) return `        <ul>\n${b.ul.map(li => `          <li>${esc(li)}</li>`).join('\n')}\n        </ul>`;
     return `        <p>${esc(b.p)}</p>`;
   }).join('\n');
 }
 
-/* Cabecera común de cada página de la sección. `base` es la ruta
-   relativa hasta la raíz del sitio ('../' o '../../'). */
-function head(o, base) {
+const FUENTES = '<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">';
+const ICONO = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
+  .split('\n').find(l => l.includes('rel="icon"'));
+
+/* `o.base` es la ruta hasta la raíz del sitio; `o.home` hasta la
+   portada del idioma; `o.alt` hasta la misma página en el otro idioma. */
+function head(o) {
   return `<!DOCTYPE html>
 <!-- Archivo generado por scripts/build-blog.js. No editar a mano. -->
-<html lang="es">
+<html lang="${o.lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -63,29 +117,31 @@ function head(o, base) {
 <meta name="description" content="${attr(o.description)}">
 <meta name="theme-color" content="#0C2E1E">
 <link rel="canonical" href="${o.url}">
+<link rel="alternate" hreflang="es" href="${o.urlEs}">
+<link rel="alternate" hreflang="en" href="${o.urlEn}">
+<link rel="alternate" hreflang="x-default" href="${o.urlEs}">
 
 <meta property="og:type" content="${o.ogType}">
 <meta property="og:site_name" content="${MARCA}">
-<meta property="og:title" content="${attr(o.ogTitle || o.title)}">
+<meta property="og:title" content="${attr(o.title)}">
 <meta property="og:description" content="${attr(o.description)}">
 <meta property="og:url" content="${o.url}">
-<meta property="og:locale" content="es_ES">
+<meta property="og:locale" content="${o.locale}">
 <meta name="twitter:card" content="summary">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%237EC242'/%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%230C2E1E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' transform='translate(5 5) scale(0.58)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="${base}assets/site.css">
+${FUENTES}
+${ICONO}
+<link rel="stylesheet" href="${o.base}assets/site.css">
 ${o.jsonld}
 </head>
-<body data-lang-lock="es" data-home="${base}index.html">
+<body data-lang-lock="${o.lang}" data-lang-alt="${o.alt}" data-home="${o.home}">
 <div data-layout="header"></div>
 <main id="main">`;
 }
 
-function pie(base) {
-  return `</main>
+const pie = (base) => `</main>
 <div data-layout="footer"></div>
 <div data-layout="legal"></div>
 <div data-layout="totop"></div>
@@ -97,38 +153,57 @@ function pie(base) {
 </body>
 </html>
 `;
+
+const urlIndice = (i) => `${SITE}/${L[i].dir}/`;
+const urlPost = (i, slug) => `${SITE}/${L[i].dir}/${slug}/`;
+
+function escribir(rel, html) {
+  const destino = path.join(ROOT, rel);
+  fs.mkdirSync(path.dirname(destino), { recursive: true });
+  fs.writeFileSync(destino, html);
 }
 
-/* ---------- Índice ---------- */
-const tarjetas = articulos.map(a => `        <article class="nov-card">
-          <a class="nov-link" href="${a.slug}/">
-            <span class="nov-tag">${esc(a.modulo)}</span>
-            <h2>${esc(a.titulo)}</h2>
-            <p>${esc(a.resumen)}</p>
-            <span class="nov-meta"><time datetime="${a.fecha}">${fechaLarga(a.fecha)}</time> · ${minutos(a)} min de lectura</span>
-          </a>
-        </article>`).join('\n');
+['es', 'en'].forEach(i => {
+  const c = L[i];
+  /* Profundidad: el índice de es cuelga de 1 carpeta y el de en de 2. */
+  const hondoIndice = c.dir.split('/').length;
+  const baseIndice = '../'.repeat(hondoIndice);
+  const homeIndice = '../'.repeat(hondoIndice - 1) + 'index.html';
 
-const ldIndice = `<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Blog","name":"Novedades · ${MARCA}",
- "url":"${SITE}/novedades/",
- "description":"Cómo funciona cada módulo del software, explicado para talleres de chapa y pintura.",
- "blogPost":[${articulos.map(a => `{"@type":"BlogPosting","headline":${JSON.stringify(a.titulo)},"url":"${SITE}/novedades/${a.slug}/","datePublished":"${a.fecha}"}`).join(',')}]}
+  /* ----- Índice ----- */
+  const tarjetas = articulos.map(a => {
+    const t = txt(a, i);
+    return `        <article class="nov-card">
+          <a class="nov-link" href="${a.slug}/">
+            <span class="nov-tag">${esc(t.modulo)}</span>
+            <h2>${esc(t.titulo)}</h2>
+            <p>${esc(t.resumen)}</p>
+            <span class="nov-meta"><time datetime="${a.fecha}">${c.fecha(a.fecha)}</time> · ${minutos(a, i)} ${c.lectura}</span>
+          </a>
+        </article>`;
+  }).join('\n');
+
+  const ldIndice = `<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Blog","name":${JSON.stringify(c.seccion + ' · ' + MARCA)},
+ "url":"${urlIndice(i)}","inLanguage":"${c.lang}",
+ "description":${JSON.stringify(c.descBlog)},
+ "blogPost":[${articulos.map(a => `{"@type":"BlogPosting","headline":${JSON.stringify(txt(a, i).titulo)},"url":"${urlPost(i, a.slug)}","datePublished":"${a.fecha}"}`).join(',')}]}
 </script>`;
 
-const indice = head({
-  title: 'Novedades · ' + MARCA,
-  description: 'Cómo funciona cada módulo del software de gestión para talleres de chapa y pintura: recepción digital, peritaje de daños, seguimiento, cortesía, portal del cliente y entrega.',
-  url: SITE + '/novedades/',
-  ogType: 'website',
-  jsonld: ldIndice,
-}, '../') + `
+  escribir(`${c.dir}/index.html`, head({
+    lang: c.lang, locale: c.locale,
+    title: c.tituloIndice, description: c.descIndice,
+    url: urlIndice(i), urlEs: urlIndice('es'), urlEn: urlIndice('en'),
+    ogType: 'website', jsonld: ldIndice,
+    base: baseIndice, home: homeIndice,
+    alt: baseIndice + L[c.altDir === 'novedades' ? 'es' : 'en'].dir + '/',
+  }) + `
   <section class="nov-hero">
     <div class="wrap">
-      <span class="eyebrow">Novedades</span>
-      <h1>Cómo funciona cada pieza del sistema</h1>
-      <p class="section-lead">Un artículo por módulo, escrito para quien está en el mostrador: qué resuelve, qué queda registrado y qué cambia en el día a día del taller.</p>
-      <div class="share share-dark" data-share data-share-title="Novedades · ${attr(MARCA)}"></div>
+      <span class="eyebrow">${esc(c.seccion)}</span>
+      <h1>${esc(c.h1Indice)}</h1>
+      <p class="section-lead">${esc(c.leadIndice)}</p>
+      <div class="share share-dark" data-share data-share-title="${attr(c.tituloIndice)}"></div>
     </div>
   </section>
 
@@ -142,124 +217,119 @@ ${tarjetas}
 
   <section class="cta-band">
     <div class="wrap">
-      <h2>¿Lo vemos sobre tu taller?</h2>
-      <p>Te enseñamos en 20 minutos cómo quedaría tu ciclo completo dentro del sistema, con tus propios números.</p>
-      <a href="../index.html#contacto" class="btn">Solicitar una demo</a>
+      <h2>${esc(c.ctaIndiceH)}</h2>
+      <p>${esc(c.ctaIndiceP)}</p>
+      <a href="${homeIndice}#contacto" class="btn">${esc(c.ctaBtn)}</a>
     </div>
   </section>
-` + pie('../');
+` + pie(baseIndice));
 
-fs.mkdirSync(path.join(ROOT, 'novedades'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'novedades/index.html'), indice);
+  /* ----- Artículos ----- */
+  const hondoPost = hondoIndice + 1;
+  const basePost = '../'.repeat(hondoPost);
+  const homePost = '../'.repeat(hondoPost - 1) + 'index.html';
 
-/* ---------- Artículos ---------- */
-articulos.forEach((a, i) => {
-  const url = `${SITE}/novedades/${a.slug}/`;
-  const otros = articulos.filter((_, j) => j !== i).slice(0, 2);
+  articulos.forEach((a, n) => {
+    const t = txt(a, i);
+    const otros = articulos.filter((_, j) => j !== n).slice(0, 2);
 
-  const ld = `<script type="application/ld+json">
+    const ld = `<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BlogPosting",
- "headline":${JSON.stringify(a.titulo)},
- "description":${JSON.stringify(a.resumen)},
+ "headline":${JSON.stringify(t.titulo)},
+ "description":${JSON.stringify(t.resumen)},
  "datePublished":"${a.fecha}","dateModified":"${a.fecha}",
- "inLanguage":"es","author":{"@type":"Organization","name":"${MARCA}"},
+ "inLanguage":"${c.lang}","author":{"@type":"Organization","name":"${MARCA}"},
  "publisher":{"@type":"Organization","name":"${MARCA}"},
- "mainEntityOfPage":{"@type":"WebPage","@id":"${url}"}}
+ "mainEntityOfPage":{"@type":"WebPage","@id":"${urlPost(i, a.slug)}"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"Inicio","item":"${SITE}/"},
- {"@type":"ListItem","position":2,"name":"Novedades","item":"${SITE}/novedades/"},
- {"@type":"ListItem","position":3,"name":${JSON.stringify(a.titulo)}}]}
+ {"@type":"ListItem","position":1,"name":${JSON.stringify(MARCA)},"item":"${SITE}/${i === 'en' ? 'en/' : ''}"},
+ {"@type":"ListItem","position":2,"name":${JSON.stringify(c.seccion)},"item":"${urlIndice(i)}"},
+ {"@type":"ListItem","position":3,"name":${JSON.stringify(t.titulo)}}]}
 </script>`;
 
-  const relacionados = otros.map(o => `          <a class="rel-card" href="../${o.slug}/">
-            <span class="nov-tag">${esc(o.modulo)}</span>
-            <strong>${esc(o.titulo)}</strong>
+    const relacionados = otros.map(o => `          <a class="rel-card" href="../${o.slug}/">
+            <span class="nov-tag">${esc(txt(o, i).modulo)}</span>
+            <strong>${esc(txt(o, i).titulo)}</strong>
           </a>`).join('\n');
 
-  const html = head({
-    title: a.titulo + ' · ' + MARCA,
-    description: a.resumen,
-    url,
-    ogType: 'article',
-    jsonld: ld,
-  }, '../../') + `
+    escribir(`${c.dir}/${a.slug}/index.html`, head({
+      lang: c.lang, locale: c.locale,
+      title: t.titulo + ' · ' + MARCA, description: t.resumen,
+      url: urlPost(i, a.slug), urlEs: urlPost('es', a.slug), urlEn: urlPost('en', a.slug),
+      ogType: 'article', jsonld: ld,
+      base: basePost, home: homePost,
+      alt: basePost + L[c.altDir === 'novedades' ? 'es' : 'en'].dir + '/' + a.slug + '/',
+    }) + `
   <article class="post">
     <header class="post-hero">
       <div class="wrap-sm">
-        <nav class="crumbs" aria-label="Ruta de navegación">
-          <a href="../">Novedades</a> <span aria-hidden="true">›</span> <span>${esc(a.modulo)}</span>
+        <nav class="crumbs" aria-label="${attr(c.rutaAria)}">
+          <a href="../">${esc(c.seccion)}</a> <span aria-hidden="true">›</span> <span>${esc(t.modulo)}</span>
         </nav>
-        <h1>${esc(a.titulo)}</h1>
-        <p class="post-meta"><time datetime="${a.fecha}">${fechaLarga(a.fecha)}</time> · ${minutos(a)} min de lectura</p>
+        <h1>${esc(t.titulo)}</h1>
+        <p class="post-meta"><time datetime="${a.fecha}">${c.fecha(a.fecha)}</time> · ${minutos(a, i)} ${c.lectura}</p>
       </div>
     </header>
 
     <div class="post-body">
       <div class="wrap-sm">
-${cuerpoHTML(a)}
+${cuerpoHTML(a, i)}
 
-        <div class="share" data-share data-share-title="${attr(a.titulo)}"></div>
+        <div class="share" data-share data-share-title="${attr(t.titulo)}"></div>
       </div>
     </div>
   </article>
 
   <section class="post-rel">
     <div class="wrap-sm">
-      <h2 class="rel-h">Seguir leyendo</h2>
+      <h2 class="rel-h">${esc(c.seguirLeyendo)}</h2>
       <div class="rel-grid">
 ${relacionados}
       </div>
-      <a class="post-back" href="../">← Todas las novedades</a>
+      <a class="post-back" href="../">${esc(c.volver)}</a>
     </div>
   </section>
 
   <section class="cta-band">
     <div class="wrap">
-      <h2>Verlo funcionando con tus datos</h2>
-      <p>Una demo corta, con tu caso concreto encima de la mesa.</p>
-      <a href="../../index.html#contacto" class="btn">Solicitar una demo</a>
+      <h2>${esc(c.ctaPostH)}</h2>
+      <p>${esc(c.ctaPostP)}</p>
+      <a href="${homePost}#contacto" class="btn">${esc(c.ctaBtn)}</a>
     </div>
   </section>
-` + pie('../../');
-
-  fs.mkdirSync(path.join(ROOT, 'novedades', a.slug), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'novedades', a.slug, 'index.html'), html);
+` + pie(basePost));
+  });
 });
 
 /* ---------- Sitemap ---------- */
 const hoy = new Date().toISOString().slice(0, 10);
-const alt = `    <xhtml:link rel="alternate" hreflang="es" href="${SITE}/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="${SITE}/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>`;
+const par = (es, en) => `    <xhtml:link rel="alternate" hreflang="es" href="${es}"/>
+    <xhtml:link rel="alternate" hreflang="en" href="${en}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${es}"/>`;
+
+const entrada = (loc, mod, es, en) => `  <url>
+    <loc>${loc}</loc>
+    <lastmod>${mod}</lastmod>
+${par(es, en)}
+  </url>`;
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <!-- Generado por scripts/build-blog.js. /gracias/ y /thank-you/ no van aquí: llevan noindex. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>${SITE}/</loc>
-    <lastmod>${hoy}</lastmod>
-${alt}
-  </url>
-  <url>
-    <loc>${SITE}/en/</loc>
-    <lastmod>${hoy}</lastmod>
-${alt}
-  </url>
-  <url>
-    <loc>${SITE}/novedades/</loc>
-    <lastmod>${articulos[0].fecha}</lastmod>
-  </url>
-${articulos.map(a => `  <url>
-    <loc>${SITE}/novedades/${a.slug}/</loc>
-    <lastmod>${a.fecha}</lastmod>
-  </url>`).join('\n')}
+${entrada(SITE + '/', hoy, SITE + '/', SITE + '/en/')}
+${entrada(SITE + '/en/', hoy, SITE + '/', SITE + '/en/')}
+${entrada(urlIndice('es'), articulos[0].fecha, urlIndice('es'), urlIndice('en'))}
+${entrada(urlIndice('en'), articulos[0].fecha, urlIndice('es'), urlIndice('en'))}
+${articulos.map(a => [
+  entrada(urlPost('es', a.slug), a.fecha, urlPost('es', a.slug), urlPost('en', a.slug)),
+  entrada(urlPost('en', a.slug), a.fecha, urlPost('es', a.slug), urlPost('en', a.slug)),
+].join('\n')).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap);
-
 
 /* ---------- llms.txt ----------
    Resumen del sitio en Markdown para asistentes de IA. No es un
@@ -273,17 +343,18 @@ Para quién es: talleres de chapa y pintura en España, desde el taller independ
 
 Modelo de precio: suscripción mensual plana por taller, con usuarios ilimitados y sin coste por usuario. El asistente de IA va incluido, no como extra de pago; también se admite usar una clave propia de un proveedor de IA sin coste añadido. Los importes no se publican en la web: se piden por el formulario de contacto. Sin permanencia y con los datos alojados en la Unión Europea.
 
-Idiomas: español (principal) e inglés. Los artículos de la sección de novedades están solo en español.
+Idiomas: todo el sitio está en español e inglés. Cada artículo tiene su equivalente en el otro idioma, enlazados con hreflang.
 
 ## Páginas
 
 - [Portada](${SITE}/): propuesta de valor, los ocho módulos del producto, las seis etapas del ciclo del vehículo, portal de cliente y asistente de IA, planes y preguntas frecuentes.
-- [Home (English)](${SITE}/en/): la misma información en inglés.
-- [Novedades](${SITE}/novedades/): un artículo por módulo, explicando qué resuelve y qué queda registrado.
+- [Home (English)](${SITE}/en/): the same information in English.
+- [Novedades](${urlIndice('es')}): un artículo por módulo, explicando qué resuelve y qué queda registrado.
+- [News (English)](${urlIndice('en')}): one article per module.
 
 ## Artículos sobre las funcionalidades
 
-${articulos.map(a => `- [${a.titulo}](${SITE}/novedades/${a.slug}/): ${a.resumen}`).join('\n')}
+${articulos.map(a => `- [${a.titulo}](${urlPost('es', a.slug)}): ${a.resumen}\n  - English: [${a.en.titulo}](${urlPost('en', a.slug)})`).join('\n')}
 
 ## Módulos del producto
 
@@ -303,4 +374,4 @@ ${articulos.map(a => `- [${a.titulo}](${SITE}/novedades/${a.slug}/): ${a.resumen
 `;
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), llms);
 
-console.log(`novedades/index.html y ${articulos.length} artículos generados. sitemap.xml y llms.txt actualizados.`);
+console.log(`Generados: 2 índices y ${articulos.length * 2} artículos (es + en). sitemap.xml y llms.txt actualizados.`);

@@ -42,6 +42,7 @@
         <li><a href="#precios" data-i18n="nav_precios">Precios</a></li>
         <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
         <li class="solo-es"><a href="/novedades/" data-i18n="nav_novedades">Novedades</a></li>
+        <li class="solo-en"><a href="/en/news/" data-i18n="nav_novedades">News</a></li>
         <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
         <li><a href="#contacto" class="btn" data-i18n="nav_demo">Solicitar demo</a></li>
       </ul>
@@ -83,6 +84,7 @@
           <li><a href="#precios" data-i18n="f_l_price">Precios</a></li>
           <li><a href="#faq" data-i18n="f_l_faq">Preguntas frecuentes</a></li>
           <li class="solo-es"><a href="/novedades/" data-i18n="f_l_novedades">Novedades</a></li>
+          <li class="solo-en"><a href="/en/news/" data-i18n="f_l_novedades">News</a></li>
         </ul>
       </div>
 

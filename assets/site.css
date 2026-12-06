@@ -551,8 +551,9 @@ footer .brand-text small{color:var(--lime);}
 .share-dark .share-b,.share-footer .share-b{background:transparent;border-color:var(--forest-line);color:var(--on-dark)}
 .share-dark .share-b:hover,.share-footer .share-b:hover{background:var(--lime);border-color:var(--lime);color:var(--forest)}
 .share-dark .share-done,.share-footer .share-done{color:var(--on-dark-2)}
-/* la sección de novedades es solo en español */
+/* cada idioma enseña el enlace a su propia sección de novedades */
 body[data-lang-lock="en"] .solo-es{display:none}
+body:not([data-lang-lock="en"]) .solo-en{display:none}
 
 /* ---------- NOVEDADES: índice ---------- */
 .nov-hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
