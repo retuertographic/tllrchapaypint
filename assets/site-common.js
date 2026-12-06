@@ -405,6 +405,91 @@
     });
   }
 
+
+  /* ---------- Compartir ----------
+     Cualquier <div class="share" data-share data-share-title="..."></div>
+     se rellena con los botones. En móvil, donde el navegador ofrece el
+     menú nativo de compartir, se muestra además un botón que lo abre. */
+  var ICONOS = {
+    nativo:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>',
+    whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.4 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14 3.5 13 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/><path d="M17.1 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.6-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05C20.5 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.32-2.02-3.32-2.02 0-2.33 1.58-2.33 3.21V21H9z"/></svg>',
+    x:        '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-6.9l-5.4-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.9 6.3L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg>',
+    email:    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>',
+    enlace:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.5-1.5"/></svg>',
+    ok:       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>',
+  };
+
+  function montarCompartir(caja) {
+    var url = location.href.split('#')[0];
+    var titulo = caja.getAttribute('data-share-title') || document.title;
+    var u = encodeURIComponent(url), ti = encodeURIComponent(titulo);
+
+    var enlaces = [
+      { k: 'whatsapp', label: 'WhatsApp', href: 'https://wa.me/?text=' + ti + '%20' + u },
+      { k: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/sharing/share-offsite/?url=' + u },
+      { k: 'x',        label: 'X',        href: 'https://twitter.com/intent/tweet?url=' + u + '&text=' + ti },
+      { k: 'email',    label: 'Email',    href: 'mailto:?subject=' + ti + '&body=' + u },
+    ];
+
+    var html = '<span class="share-label">' + t('share_label') + '</span><div class="share-btns">';
+    if (navigator.share) {
+      html += '<button type="button" class="share-b share-native" aria-label="' + t('share_native') + '">' +
+              ICONOS.nativo + '<span>' + t('share_native') + '</span></button>';
+    }
+    html += enlaces.map(function (l) {
+      return '<a class="share-b" href="' + l.href + '" target="_blank" rel="noopener noreferrer" aria-label="' +
+             t('share_on') + ' ' + l.label + '">' + ICONOS[l.k] + '</a>';
+    }).join('');
+    html += '<button type="button" class="share-b share-copy" aria-label="' + t('share_copy') + '">' +
+            ICONOS.enlace + '</button></div>' +
+            '<span class="share-done" role="status" aria-live="polite"></span>';
+    caja.innerHTML = html;
+
+    var aviso = caja.querySelector('.share-done');
+    var copiar = caja.querySelector('.share-copy');
+    copiar.addEventListener('click', function () {
+      var hecho = function () {
+        copiar.innerHTML = ICONOS.ok;
+        copiar.classList.add('ok');
+        aviso.textContent = t('share_copied');
+        setTimeout(function () {
+          copiar.innerHTML = ICONOS.enlace;
+          copiar.classList.remove('ok');
+          aviso.textContent = '';
+        }, 2200);
+      };
+      /* Respaldo sin prompt(): algunos navegadores niegan el
+         portapapeles si la pestaña no tiene el foco. */
+      var aLaAntigua = function () {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:-100px;opacity:0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) { hecho(); } else { aviso.textContent = url; }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(hecho, aLaAntigua);
+      } else {
+        aLaAntigua();
+      }
+    });
+
+    var nativo = caja.querySelector('.share-native');
+    if (nativo) {
+      nativo.addEventListener('click', function () {
+        navigator.share({ title: titulo, url: url }).catch(function () {});
+      });
+    }
+  }
+
+  document.querySelectorAll('[data-share]').forEach(montarCompartir);
+
   /* ---------- Arranque ---------- */
   setLanguage(currentLang);
 })();

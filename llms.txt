@@ -1,0 +1,42 @@
+# Taller de Chapa y Pintura
+
+> Software de gestión integral para talleres de chapa y pintura. Cubre el ciclo completo del vehículo: recepción con firma digital, peritaje de daños sobre un esquema visual, documentación con fotos y vídeos, seguimiento del estado de la reparación, vehículos de cortesía y entrega, con portal de cliente en tiempo real y asistente de IA por voz y chat.
+
+Para quién es: talleres de chapa y pintura en España, desde el taller independiente de una sola sede hasta grupos multi-taller y concesionarios multi-marca, cada uno con su instancia aislada y marca propia.
+
+Modelo de precio: suscripción mensual plana por taller, con usuarios ilimitados y sin coste por usuario. El asistente de IA va incluido, no como extra de pago; también se admite usar una clave propia de un proveedor de IA sin coste añadido. Los importes no se publican en la web: se piden por el formulario de contacto. Sin permanencia y con los datos alojados en la Unión Europea.
+
+Idiomas: español (principal) e inglés. Los artículos de la sección de novedades están solo en español.
+
+## Páginas
+
+- [Portada](https://www.tallerdechapaypintura.com/): propuesta de valor, los ocho módulos del producto, las seis etapas del ciclo del vehículo, portal de cliente y asistente de IA, planes y preguntas frecuentes.
+- [Home (English)](https://www.tallerdechapaypintura.com/en/): la misma información en inglés.
+- [Novedades](https://www.tallerdechapaypintura.com/novedades/): un artículo por módulo, explicando qué resuelve y qué queda registrado.
+
+## Artículos sobre las funcionalidades
+
+- [La recepción con firma digital: qué cambia cuando el parte deja de ser papel](https://www.tallerdechapaypintura.com/novedades/recepcion-con-firma-digital/): El parte de entrada en papel se pierde, se archiva mal y no sirve ante una reclamación. Así funciona la recepción firmada en tablet y qué queda registrado.
+- [Marcar los daños sobre el esquema del vehículo en vez de describirlos](https://www.tallerdechapaypintura.com/novedades/peritaje-de-danos-sobre-el-esquema/): «Golpe en aleta delantera izquierda» significa una cosa para quien lo escribe y otra para quien lo lee. Marcar sobre un esquema visual elimina esa ambigüedad.
+- [Fotos y vídeos atados a la orden, no al móvil de quien las hizo](https://www.tallerdechapaypintura.com/novedades/fotos-y-videos-por-orden-de-trabajo/): Las fotos del antes y el después suelen acabar repartidas entre varios teléfonos y WhatsApp. Si no están en la orden, para una reclamación es como si no existieran.
+- [Seguimiento por fases: que todo el taller sepa dónde está cada coche](https://www.tallerdechapaypintura.com/novedades/seguimiento-del-estado-de-la-reparacion/): Peritaje, chapa, pintura, montaje, control. Cuando el estado de cada vehículo es visible para todos, desaparecen las vueltas al taller a preguntar.
+- [Vehículos de cortesía: saber en todo momento quién tiene cada llave](https://www.tallerdechapaypintura.com/novedades/vehiculos-de-cortesia/): Una flota de sustitución sin registro acaba en llamadas para localizar coches, multas sin asignar y vehículos parados que se creían ocupados.
+- [El portal del cliente: la llamada que ya no entra](https://www.tallerdechapaypintura.com/novedades/portal-del-cliente-en-tiempo-real/): Un enlace privado donde el cliente ve en qué fase está su coche, las fotos del avance y la fecha estimada. Sin app, sin registro y sin contraseñas.
+- [Preguntar por un coche sin soltar la pistola de pintura](https://www.tallerdechapaypintura.com/novedades/asistente-de-ia-por-voz-y-chat/): Un asistente al que se le habla: en qué fase está una matrícula, qué queda pendiente hoy, redactar el parte de recepción o resumir la orden de trabajo.
+- [La entrega: cerrar el expediente para que sirva dentro de dos años](https://www.tallerdechapaypintura.com/novedades/entrega-y-cierre-del-expediente/): Checklist final, conformidad firmada y un expediente que se archiva completo. El momento en que el trabajo deja de ser una reparación y pasa a ser una prueba.
+
+## Módulos del producto
+
+- Recepción con firma digital: el cliente firma en tablet o móvil; la firma queda unida a la fecha, la hora y el expediente.
+- Peritaje de daños sobre esquema visual: tipo, zona y gravedad marcados sobre una silueta del vehículo.
+- Documentación con fotos y vídeos: asociados a la orden de trabajo y a la fase, no al dispositivo de quien las toma.
+- Seguimiento del estado: fases reales del taller (peritaje, espera de pieza, chapa, preparación, cabina, montaje, control).
+- Vehículos de cortesía: flota de sustitución asignada a una reparación concreta, con kilómetros y fechas de entrega y devolución.
+- Portal del cliente: enlace privado con estado, fotos del avance y fecha estimada; sin app, sin registro y sin contraseña.
+- Asistente de IA por voz y chat: consulta del estado, redacción del parte de recepción y resumen de la orden de trabajo.
+- Entrega y cierre: checklist final, conformidad firmada y expediente archivado completo.
+
+## Contacto
+
+- Email: info@tallerdechapaypintura.es
+- Solicitar una demostración: https://www.tallerdechapaypintura.com/#contacto

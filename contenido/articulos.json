@@ -1,0 +1,297 @@
+{
+  "articulos": [
+    {
+      "slug": "recepcion-con-firma-digital",
+      "fecha": "2026-12-01",
+      "modulo": "Recepción",
+      "titulo": "La recepción con firma digital: qué cambia cuando el parte deja de ser papel",
+      "resumen": "El parte de entrada en papel se pierde, se archiva mal y no sirve ante una reclamación. Así funciona la recepción firmada en tablet y qué queda registrado.",
+      "cuerpo": [
+        {
+          "p": "La recepción es el momento más delicado del día en un taller de chapa y pintura, y suele ser el peor documentado. El cliente tiene prisa, el mostrador está lleno y el parte se rellena a mano en dos minutos. Semanas después, si hay discusión sobre un golpe que ya venía de antes, ese papel es toda la prueba que existe."
+        },
+        {
+          "h2": "Qué se firma exactamente"
+        },
+        {
+          "p": "En la recepción digital el cliente firma en la tablet o en su propio móvil, y la firma no viaja sola: queda unida a la fecha, la hora y el expediente concreto que se está firmando. Es decir, no se guarda «una firma», se guarda la conformidad de esa persona con ese estado del vehículo en ese momento."
+        },
+        {
+          "p": "El parte incluye la matrícula, los datos del cliente, los del seguro si lo hay, los daños marcados y las fotos tomadas en ese instante. Todo entra en la ficha del vehículo antes de que el coche se mueva del mostrador."
+        },
+        {
+          "h2": "Por qué importa cuando llega una reclamación"
+        },
+        {
+          "p": "La diferencia entre discutir y zanjar es tener el expediente completo en un mismo sitio. Ante una reclamación puedes mostrar el parte firmado, las fotos del estado de entrada con su hora, los daños que se marcaron y todo lo que pasó después. No hay que buscar en una carpeta ni en el móvil de nadie."
+        },
+        {
+          "ul": [
+            "El parte queda sellado y con fecha, sin posibilidad de rellenarlo «luego».",
+            "Las fotos de entrada se guardan con el parte, no en una galería aparte.",
+            "El cliente recibe su copia sin que nadie tenga que fotocopiar nada."
+          ]
+        },
+        {
+          "h2": "Lo que gana el mostrador"
+        },
+        {
+          "p": "El efecto práctico más inmediato no es legal, es de tiempo. Una recepción bien hecha en papel lleva varios minutos y acaba archivada en un sitio del que nadie se acuerda. En tablet, los datos del cliente que ya existe se recuperan por matrícula y el parte se cierra con la firma. Lo que antes era rellenar, fotocopiar y archivar pasa a ser un paso."
+        },
+        {
+          "p": "Y hay un efecto secundario que los talleres valoran más de lo esperado: el cliente percibe orden. Firmar en una pantalla, recibir la copia al momento y saber que su coche ya tiene un expediente abierto transmite otra cosa que un papel con bolígrafo."
+        }
+      ]
+    },
+    {
+      "slug": "peritaje-de-danos-sobre-el-esquema",
+      "fecha": "2026-11-24",
+      "modulo": "Peritaje de daños",
+      "titulo": "Marcar los daños sobre el esquema del vehículo en vez de describirlos",
+      "resumen": "«Golpe en aleta delantera izquierda» significa una cosa para quien lo escribe y otra para quien lo lee. Marcar sobre un esquema visual elimina esa ambigüedad.",
+      "cuerpo": [
+        {
+          "p": "Describir daños con palabras es una fuente inagotable de malentendidos. «Roce en el paragolpes» puede ser un arañazo superficial o una pieza para sustituir, y entre quien recibe el coche y quien lo repara hay casi siempre una interpretación de por medio."
+        },
+        {
+          "h2": "Tipo, zona y gravedad, en segundos"
+        },
+        {
+          "p": "El peritaje sobre esquema funciona al revés: en lugar de escribir, se toca. Se marca el punto exacto sobre una silueta del vehículo y se elige el tipo de daño, la zona y la gravedad. Lo que queda no es una frase, es un dato estructurado que el chapista, el pintor y el administrativo leen igual."
+        },
+        {
+          "p": "Eso también significa que se puede contar. Cuántos vehículos entran con daño en un mismo panel, qué tipo de reparación se repite, qué zonas se subestiman al presupuestar. Con texto libre esa información es irrecuperable; con marcas sobre esquema, está ahí desde el primer día."
+        },
+        {
+          "h2": "El esquema no sustituye a las fotos"
+        },
+        {
+          "p": "Conviene decirlo claro, porque es un error habitual: el esquema ordena, las fotos prueban. El esquema permite que todo el taller entienda el alcance de un vistazo; las fotos y los vídeos son lo que sostiene una reclamación. Van juntos en el mismo expediente y por eso se documentan en el mismo paso."
+        },
+        {
+          "h2": "Qué cambia en el presupuesto"
+        },
+        {
+          "p": "Cuando el daño está marcado con tipo y gravedad, presupuestar deja de depender de la memoria de quien recibió el coche. El que prepara la valoración ve exactamente lo mismo que vio el de recepción, y las diferencias entre lo presupuestado y lo realmente reparado se reducen."
+        },
+        {
+          "p": "No elimina las sorpresas —en chapa siempre aparece algo al desmontar—, pero quita del medio las que venían simplemente de no habernos entendido."
+        }
+      ]
+    },
+    {
+      "slug": "fotos-y-videos-por-orden-de-trabajo",
+      "fecha": "2026-11-17",
+      "modulo": "Documentación",
+      "titulo": "Fotos y vídeos atados a la orden, no al móvil de quien las hizo",
+      "resumen": "Las fotos del antes y el después suelen acabar repartidas entre varios teléfonos y WhatsApp. Si no están en la orden, para una reclamación es como si no existieran.",
+      "cuerpo": [
+        {
+          "p": "Casi todos los talleres hacen fotos. El problema no es ese: es dónde acaban. Repartidas entre el móvil del jefe de taller, el de recepción y algún grupo de WhatsApp, sin fecha fiable y sin forma de saber a qué vehículo corresponde la del fondo borroso."
+        },
+        {
+          "h2": "El criterio: la foto pertenece a la orden"
+        },
+        {
+          "p": "Cada imagen y cada vídeo se suben desde el móvil o la tablet directamente a la orden de trabajo del vehículo. No a una galería general que luego hay que clasificar: a la orden. Y con la fase en la que se tomaron, de modo que el expediente cuenta por sí solo la historia de la reparación."
+        },
+        {
+          "ul": [
+            "Estado de entrada, antes de tocar nada.",
+            "Daño oculto que aparece al desmontar, que es la foto que más discusiones evita.",
+            "Fases intermedias: preparación, cabina, montaje.",
+            "Estado final, antes de la entrega."
+          ]
+        },
+        {
+          "h2": "El daño oculto es la foto que más se agradece"
+        },
+        {
+          "p": "La conversación difícil con un cliente rara vez es por el daño visible: es por lo que aparece al desmontar y encarece el presupuesto. Enseñar la foto del momento exacto en que se descubrió, con su fecha, convierte una discusión en una explicación."
+        },
+        {
+          "h2": "Y de paso alimenta el portal del cliente"
+        },
+        {
+          "p": "Hay un beneficio que no se busca y que acaba siendo el más visible: esas mismas fotos son las que ve el cliente en su portal. Documentar deja de ser una tarea administrativa que nadie quiere hacer y pasa a ser lo que mantiene al cliente informado sin una sola llamada."
+        },
+        {
+          "p": "Cuando el equipo entiende esa relación, las fotos empiezan a subirse solas. Es un cambio de hábito que cuesta dos semanas y que luego nadie quiere deshacer."
+        }
+      ]
+    },
+    {
+      "slug": "seguimiento-del-estado-de-la-reparacion",
+      "fecha": "2026-11-10",
+      "modulo": "Seguimiento",
+      "titulo": "Seguimiento por fases: que todo el taller sepa dónde está cada coche",
+      "resumen": "Peritaje, chapa, pintura, montaje, control. Cuando el estado de cada vehículo es visible para todos, desaparecen las vueltas al taller a preguntar.",
+      "cuerpo": [
+        {
+          "p": "En un taller mediano hay en cualquier momento entre quince y treinta vehículos en curso. Saber dónde está cada uno suele depender de una pizarra, de la memoria del jefe de taller o de ir a mirar. Las tres opciones fallan justo cuando más falta hace: cuando llama un cliente o un perito."
+        },
+        {
+          "h2": "Fases, no porcentajes inventados"
+        },
+        {
+          "p": "El seguimiento se organiza por fases reales del trabajo —peritaje, espera de pieza, chapa, preparación, cabina de pintura, montaje, control de calidad— y no por un porcentaje que alguien tiene que estimar. Cada cambio de fase lo hace quien ejecuta el trabajo, desde su puesto, y queda con su hora."
+        },
+        {
+          "p": "Esa decisión tiene una consecuencia importante: el dato es fiable porque lo introduce quien lo sabe, en el momento en que ocurre, y no una persona que al final del día reconstruye lo que cree que ha pasado."
+        },
+        {
+          "h2": "Lo que se ve cuando hay histórico"
+        },
+        {
+          "p": "Después de unos meses aparecen cosas que antes se intuían. Dónde se acumulan los vehículos, cuántos días se pierden de media esperando piezas, qué fase se come el plazo cuando una entrega se retrasa. Son los números con los que se negocia con proveedores y con los que se promete una fecha sin cruzar los dedos."
+        },
+        {
+          "h2": "Menos interrupciones"
+        },
+        {
+          "p": "El efecto diario es más prosaico. Recepción deja de bajar al taller a preguntar, el jefe de taller deja de ser el único que sabe, y la información que antes vivía en una conversación pasa a estar en una pantalla que cualquiera puede mirar."
+        }
+      ]
+    },
+    {
+      "slug": "vehiculos-de-cortesia",
+      "fecha": "2026-11-03",
+      "modulo": "Cortesía",
+      "titulo": "Vehículos de cortesía: saber en todo momento quién tiene cada llave",
+      "resumen": "Una flota de sustitución sin registro acaba en llamadas para localizar coches, multas sin asignar y vehículos parados que se creían ocupados.",
+      "cuerpo": [
+        {
+          "p": "La flota de cortesía empieza siendo dos coches y una libreta. Funciona hasta que son seis, y entonces aparecen los problemas de siempre: nadie sabe si el Corsa está libre, llega una multa de hace tres semanas y no consta quién lo llevaba, y un vehículo lleva nueve días fuera por una reparación que se entregó el martes pasado."
+        },
+        {
+          "h2": "Asignar es atar dos cosas"
+        },
+        {
+          "p": "Un vehículo de cortesía se asigna siempre a una reparación concreta, no a un cliente suelto. Esa relación es la que permite que el sistema sepa que, cuando esa reparación se entrega, el coche de sustitución debería volver — y avisar si no ha vuelto."
+        },
+        {
+          "p": "En la entrega y en la devolución se registran kilómetros, nivel de combustible y estado. Es el mismo criterio que con el vehículo del cliente: lo que no está documentado, no ocurrió."
+        },
+        {
+          "h2": "Disponibilidad real"
+        },
+        {
+          "p": "Con los datos en un sitio, la pregunta «¿tenemos coche para mañana?» tiene respuesta sin llamar a nadie. Y la pregunta incómoda —cuánto nos cuesta la flota y cuánto se usa de verdad— también: días ocupados frente a días parados, por vehículo."
+        },
+        {
+          "ul": [
+            "Quién tiene cada vehículo y desde cuándo.",
+            "Kilómetros y combustible en entrega y devolución.",
+            "Aviso cuando la reparación se entregó y el coche de cortesía sigue fuera.",
+            "Ocupación real de la flota a lo largo del mes."
+          ]
+        },
+        {
+          "p": "No es el módulo más vistoso, pero suele ser el que antes se nota en dinero."
+        }
+      ]
+    },
+    {
+      "slug": "portal-del-cliente-en-tiempo-real",
+      "fecha": "2026-10-27",
+      "modulo": "Portal del cliente",
+      "titulo": "El portal del cliente: la llamada que ya no entra",
+      "resumen": "Un enlace privado donde el cliente ve en qué fase está su coche, las fotos del avance y la fecha estimada. Sin app, sin registro y sin contraseñas.",
+      "cuerpo": [
+        {
+          "p": "El teléfono de recepción suena todo el día, y una buena parte de esas llamadas son la misma: «¿cómo va lo mío?». Son llamadas cortas, pero interrumpen justo a la persona que está atendiendo a alguien en el mostrador."
+        },
+        {
+          "h2": "Un enlace, nada más"
+        },
+        {
+          "p": "Cada reparación genera un enlace privado. El cliente lo abre en el móvil y ve la fase en la que está su vehículo, las fotos del avance y la fecha estimada de entrega. No hay que instalar nada, no hay que registrarse y no hay contraseña que recordar o perder."
+        },
+        {
+          "p": "Esa decisión de diseño es deliberada. Cualquier barrera —una app, un alta, una clave— convierte una herramienta útil en una que el cliente no usa, y entonces vuelve a llamar."
+        },
+        {
+          "h2": "Lo que el cliente ve y lo que no"
+        },
+        {
+          "p": "El portal muestra el estado del trabajo, no las tripas del taller. Fases, fotos del avance y fecha estimada; no costes internos, ni tiempos de cada operario, ni notas del equipo. La información que tranquiliza, sin la que genera preguntas que no tocan."
+        },
+        {
+          "h2": "El efecto medible"
+        },
+        {
+          "p": "Lo que los talleres notan primero es el descenso de llamadas entrantes. Lo que notan después es otra cosa: las reseñas mejoran. La queja habitual en las reseñas de un taller no es la calidad de la reparación, es la falta de información durante los días que el coche está dentro."
+        },
+        {
+          "p": "Informar bien no cuesta más trabajo si la información ya está en el sistema. Solo hay que dejar que el cliente la mire."
+        }
+      ]
+    },
+    {
+      "slug": "asistente-de-ia-por-voz-y-chat",
+      "fecha": "2026-10-20",
+      "modulo": "Asistente de IA",
+      "titulo": "Preguntar por un coche sin soltar la pistola de pintura",
+      "resumen": "Un asistente al que se le habla: en qué fase está una matrícula, qué queda pendiente hoy, redactar el parte de recepción o resumir la orden de trabajo.",
+      "cuerpo": [
+        {
+          "p": "En un taller casi nunca se tienen las manos libres. Esa es la razón por la que mucha información acaba sin registrarse: el momento de anotarla es justo el momento en que es imposible escribir."
+        },
+        {
+          "h2": "Hablar en vez de teclear"
+        },
+        {
+          "p": "El asistente responde por voz o por chat. «¿Cómo va el 1234 ABC?» devuelve la fase, quién lo lleva y la fecha prevista. «¿Qué entregas hay mañana?» devuelve la lista. Son preguntas que hoy se resuelven interrumpiendo a alguien."
+        },
+        {
+          "p": "También trabaja en sentido contrario: dicta el parte de recepción mientras miras el coche y el asistente lo redacta, o pide un resumen de la orden de trabajo para pasárselo al perito sin releer veinte entradas."
+        },
+        {
+          "h2": "Incluido, no como extra"
+        },
+        {
+          "p": "Aquí hay una diferencia con buena parte del mercado, que vende el asistente como módulo aparte. Va incluido en el plan. Y si prefieres usar tu propia clave de un proveedor de IA, también puedes hacerlo sin coste añadido."
+        },
+        {
+          "h2": "Lo que conviene no esperar"
+        },
+        {
+          "p": "Un asistente no decide por el taller ni sustituye el criterio de un chapista. Lo que hace bien es quitar fricción: consultar sin parar, registrar sin teclear y resumir lo que ya está escrito. Prometer más que eso sería vender humo, y en un taller el humo se detecta rápido."
+        }
+      ]
+    },
+    {
+      "slug": "entrega-y-cierre-del-expediente",
+      "fecha": "2026-10-13",
+      "modulo": "Entrega",
+      "titulo": "La entrega: cerrar el expediente para que sirva dentro de dos años",
+      "resumen": "Checklist final, conformidad firmada y un expediente que se archiva completo. El momento en que el trabajo deja de ser una reparación y pasa a ser una prueba.",
+      "cuerpo": [
+        {
+          "p": "La entrega se trata como un trámite: se avisa, el cliente viene, paga y se lleva el coche. Pero es el último momento en que se puede documentar algo, y el primero al que se vuelve cuando aparece un problema meses después."
+        },
+        {
+          "h2": "Checklist antes de dar la llave"
+        },
+        {
+          "p": "El cierre pasa por una lista de comprobación: que la reparación está completa, que el vehículo está limpio, que se han devuelto las pertenencias, que el coche de cortesía ha vuelto y que la documentación está en regla. Es sencilla y evita la mayoría de las llamadas del día siguiente."
+        },
+        {
+          "h2": "Conformidad firmada"
+        },
+        {
+          "p": "El cliente firma la conformidad con la misma lógica que en la recepción: la firma va unida a la fecha y al expediente concreto. Con eso, el ciclo queda cerrado por los dos extremos — se sabe en qué estado entró el vehículo y en qué estado salió, y ambas cosas están firmadas."
+        },
+        {
+          "h2": "Para qué sirve el archivo"
+        },
+        {
+          "p": "Un expediente cerrado reúne el parte de entrada, los daños marcados, las fotos de cada fase, el histórico de estados, el vehículo de cortesía si lo hubo y la conformidad final. Dentro de dos años, ante una reclamación o una garantía, es la diferencia entre reconstruir lo que pasó y simplemente enseñarlo."
+        },
+        {
+          "p": "Es también lo que convierte el trabajo de documentar en algo que compensa: no se documenta por burocracia, se documenta para tener con qué responder."
+        }
+      ]
+    }
+  ]
+}

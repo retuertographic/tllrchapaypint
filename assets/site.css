@@ -532,3 +532,83 @@ footer .brand-text small{color:var(--lime);}
   .thanks-next{grid-template-columns:1fr;}
   .thanks-ctas .btn{width:100%;}
 }
+
+/* ---------- COMPARTIR ---------- */
+.share{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.share-label{font-family:var(--head);font-size:.74rem;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--text-soft)}
+.share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.share-b{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--paper);
+  display:inline-flex;align-items:center;justify-content:center;color:var(--forest);cursor:pointer;
+  transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
+.share-b svg{width:17px;height:17px}
+.share-b:hover{background:var(--lime);border-color:var(--lime);color:var(--forest);transform:translateY(-2px)}
+.share-b.ok{background:var(--forest);border-color:var(--forest);color:#fff}
+.share-b.share-native{width:auto;padding:0 16px;gap:8px;font-family:var(--head);font-size:.82rem;font-weight:600}
+.share-done{font-size:.78rem;color:var(--text-soft);word-break:break-all}
+/* sobre fondo oscuro: pie y cabeceras de la sección */
+.share-dark .share-label,.share-footer .share-label{color:var(--on-dark-2)}
+.share-dark .share-b,.share-footer .share-b{background:transparent;border-color:var(--forest-line);color:var(--on-dark)}
+.share-dark .share-b:hover,.share-footer .share-b:hover{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+.share-dark .share-done,.share-footer .share-done{color:var(--on-dark-2)}
+/* la sección de novedades es solo en español */
+body[data-lang-lock="en"] .solo-es{display:none}
+
+/* ---------- NOVEDADES: índice ---------- */
+.nov-hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.nov-hero::after{content:'';position:absolute;right:-150px;top:-190px;width:520px;height:520px;
+  border-radius:50%;border:70px solid rgba(126,194,66,.10);pointer-events:none}
+.nov-hero .wrap{position:relative;z-index:2;padding-top:104px;padding-bottom:64px}
+.nov-hero .eyebrow{color:var(--lime)}
+.nov-hero h1{font-family:var(--head);font-weight:700;font-size:clamp(2rem,4.2vw,3rem);
+  line-height:1.14;margin:.5rem 0 1rem;max-width:20ch}
+.nov-hero .section-lead{color:var(--on-dark);max-width:62ch;line-height:1.75;margin-bottom:30px}
+
+.nov-list{background:var(--mist);padding:64px 0 80px}
+.nov-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.nov-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease}
+.nov-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(12,46,30,.1)}
+.nov-link{display:block;padding:30px 30px 32px}
+.nov-tag{display:inline-block;font-family:var(--head);font-size:.68rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--green);background:rgba(126,194,66,.16);
+  padding:6px 12px;border-radius:20px;margin-bottom:16px}
+.nov-card h2{font-family:var(--head);font-size:1.2rem;font-weight:600;line-height:1.32;margin-bottom:10px;color:var(--forest)}
+.nov-card p{color:var(--text-soft);font-size:.94rem;line-height:1.7;margin-bottom:18px}
+.nov-meta{font-family:var(--head);font-size:.78rem;color:var(--text-soft);font-weight:500}
+@media (max-width:860px){.nov-grid{grid-template-columns:1fr}}
+
+/* ---------- NOVEDADES: artículo ---------- */
+.post-hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.post-hero::after{content:'';position:absolute;right:-170px;bottom:-230px;width:480px;height:480px;
+  border-radius:50%;border:70px solid rgba(126,194,66,.09);pointer-events:none}
+.post-hero .wrap-sm{position:relative;z-index:2;padding-top:104px;padding-bottom:56px}
+/* <nav> global es flex con space-between: la miga lo desactiva */
+.crumbs{display:flex;justify-content:flex-start;gap:8px;font-size:.82rem;color:var(--on-dark-2);margin-bottom:18px}
+.crumbs a{color:var(--lime)}
+.crumbs a:hover{color:#fff}
+.post-hero h1{font-family:var(--head);font-weight:700;font-size:clamp(1.8rem,3.8vw,2.55rem);
+  line-height:1.18;margin-bottom:14px}
+.post-meta{color:var(--on-dark-2);font-size:.86rem;font-family:var(--head)}
+.post-body{background:var(--paper);padding:56px 0 64px}
+.post-body p{color:var(--text-soft);font-size:1.06rem;line-height:1.85;margin-bottom:22px}
+.post-body h2{font-family:var(--head);font-size:1.45rem;font-weight:600;color:var(--forest);
+  margin:42px 0 16px;line-height:1.3}
+.post-body ul{margin:0 0 24px;padding:0}
+.post-body li{color:var(--text-soft);font-size:1.02rem;line-height:1.75;margin-bottom:10px;
+  padding-left:26px;position:relative;list-style:none}
+.post-body li::before{content:'';position:absolute;left:3px;top:.62em;width:8px;height:8px;
+  border-radius:50%;background:var(--lime)}
+.post-body .share{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.post-rel{background:var(--mist);padding:56px 0 60px}
+.rel-h{font-family:var(--head);font-size:.76rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--text-soft);margin-bottom:18px}
+.rel-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:28px}
+.rel-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:22px 24px;transition:transform .2s ease,box-shadow .2s ease}
+.rel-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(12,46,30,.09)}
+.rel-card strong{display:block;font-family:var(--head);font-size:1rem;font-weight:600;
+  line-height:1.35;color:var(--forest)}
+.post-back{font-family:var(--head);font-weight:600;font-size:.88rem;color:var(--green)}
+.post-back:hover{color:var(--forest)}
+@media (max-width:860px){.rel-grid{grid-template-columns:1fr}}

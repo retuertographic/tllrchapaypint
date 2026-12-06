@@ -41,6 +41,7 @@
         <li><a href="#como-funciona" data-i18n="nav_como">Cómo funciona</a></li>
         <li><a href="#precios" data-i18n="nav_precios">Precios</a></li>
         <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+        <li class="solo-es"><a href="/novedades/" data-i18n="nav_novedades">Novedades</a></li>
         <li><a href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
         <li><a href="#contacto" class="btn" data-i18n="nav_demo">Solicitar demo</a></li>
       </ul>
@@ -81,6 +82,7 @@
           <li><a href="#como-funciona" data-i18n="f_l_flow">Cómo funciona</a></li>
           <li><a href="#precios" data-i18n="f_l_price">Precios</a></li>
           <li><a href="#faq" data-i18n="f_l_faq">Preguntas frecuentes</a></li>
+          <li class="solo-es"><a href="/novedades/" data-i18n="f_l_novedades">Novedades</a></li>
         </ul>
       </div>
 
@@ -98,6 +100,7 @@
 
     <div class="footer-bottom">
       <span>© <span id="year">2026</span> Taller de Chapa y Pintura · <span data-i18n="f_rights">Todos los derechos reservados.</span></span>
+      <div class="share share-footer" data-share></div>
       <div class="socials">
         <a data-cfg-social="linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05C20.5 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.32-2.02-3.32-2.02 0-2.33 1.58-2.33 3.21V21H9z"/></svg></a>
         <a data-cfg-social="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -179,6 +182,9 @@
 
   if (home) {
     document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      /* El enlace de salto apunta al contenido de ESTA página, no a la
+         portada: reescribirlo rompería la navegación por teclado. */
+      if (a.classList.contains('skip-link')) return;
       var hash = a.getAttribute('href');
       if (hash !== '#') a.setAttribute('href', home + hash);
     });
