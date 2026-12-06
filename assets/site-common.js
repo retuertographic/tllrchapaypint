@@ -243,6 +243,44 @@
     });
   }
 
+  /* ---------- Blog: compartir y filtro por tema ---------- */
+  document.querySelectorAll('[data-share-native]').forEach(function (btn) {
+    if (!navigator.share) return;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      navigator.share({ title: btn.getAttribute('data-title'), text: btn.getAttribute('data-text'), url: btn.getAttribute('data-url') }).catch(function () {});
+    });
+  });
+  document.querySelectorAll('[data-share-copy]').forEach(function (btn) {
+    var ok = btn.querySelector('.copy-ok');
+    btn.addEventListener('click', function () {
+      var link = btn.getAttribute('data-share-copy');
+      var done = function () {
+        if (ok) { ok.textContent = 'Enlace copiado'; setTimeout(function () { ok.textContent = ''; }, 2200); }
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(link).then(done, function () { window.prompt('Copia el enlace:', link); });
+      } else {
+        window.prompt('Copia el enlace:', link);
+      }
+    });
+  });
+  var chips = document.querySelectorAll('.blog-filters .chip');
+  var blogCount = document.getElementById('blogCount');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var n = 0;
+      document.querySelectorAll('#postGrid .post-card').forEach(function (card) {
+        var show = f === 'all' || card.getAttribute('data-cat') === f;
+        card.hidden = !show;
+        if (show) n++;
+      });
+      if (blogCount) blogCount.textContent = n + (n === 1 ? ' artículo' : ' artículos');
+    });
+  });
+
   /* ---------- Validación del formulario ---------- */
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
   var PHONE_RE = /^[0-9]{6,15}$/;

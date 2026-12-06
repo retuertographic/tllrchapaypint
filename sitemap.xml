@@ -1,19 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- /gracias/ y /thank-you/ no van aquí: llevan noindex. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.tallerdechapaypintura.com/</loc>
-    <lastmod>2026-10-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/"/>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://www.tallerdechapaypintura.com/en/</loc>
-    <lastmod>2026-10-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/"/>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/tres-llamadas-antes-de-las-diez/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/el-roce-que-ya-estaba-ahi/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/con-la-pistola-en-la-mano/</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/quien-tiene-el-corsa-blanco/</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/las-fotos-estaban-en-el-movil-de-javi/</loc>
+    <lastmod>2026-11-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/la-pizarra-que-se-borro-un-lunes/</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/el-parte-que-nadie-encontraba/</loc>
+    <lastmod>2026-10-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/esperando-la-pieza/</loc>
+    <lastmod>2026-10-15</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/la-entrega-del-viernes-a-las-siete/</loc>
+    <lastmod>2026-10-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/dos-talleres-una-sola-pantalla/</loc>
+    <lastmod>2026-10-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/el-primer-dia-de-lucia/</loc>
+    <lastmod>2026-09-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/blog/el-perito-llega-a-las-once/</loc>
+    <lastmod>2026-09-17</lastmod>
   </url>
 </urlset>
