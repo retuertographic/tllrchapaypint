@@ -13,18 +13,25 @@ sin dependencias externas y despliegue en GitHub Pages.
 ## Estructura
 
 ```
-index.html            Página completa en español (hero, cifras, qué es, módulos, proceso, precios, FAQ, contacto)
+index.html            Página completa en español (hero, cifras, qué es, módulos, proceso, precios, FAQ, noticias, contacto)
 en/index.html         La misma página en inglés — GENERADA, no editar a mano (ver abajo)
 gracias/, thank-you/  Páginas de agradecimiento tras enviar el formulario (noindex)
 404.html              Página de error para cualquier URL que no exista
 robots.txt            Permite todo y declara el sitemap
-sitemap.xml           Las dos portadas, con sus equivalencias hreflang
+sitemap.xml           Portadas, noticias y artículos con hreflang (lo genera build-blog.js)
 assets/site.css       Sistema visual completo («Verde servicio»: Rubik + Roboto, verde #0C2E1E y lima #7EC242)
 assets/config.js      ← ÚNICO archivo con los datos reales que hay que rellenar
 assets/i18n.js        Todos los textos en español e inglés
 assets/layout.js      Parciales comunes: cabecera, pie, modal legal y botón "arriba"
 assets/site-common.js Menú, idioma, FAQ, modal legal y formulario
 scripts/build-en.js   Genera en/index.html a partir de index.html + i18n.js
+contenido/articulos.json  Textos de las noticias en español y, si las hay, en inglés
+scripts/build-blog.js Genera noticias/, en/news/, el RSS, los 3 últimos de cada
+                      portada, las redirecciones de /novedades/, sitemap y llms.txt
+noticias/, en/news/   GENERADOS: listado y una carpeta por artículo
+novedades/            GENERADO: redirige la antigua sección a /noticias/
+llms.txt              GENERADO: resumen del sitio para asistentes de IA
+assets/blog/          Fotos de stock de los artículos (Freepik vía Magnific, no IA)
 ```
 
 ## Versión en inglés
@@ -35,7 +42,7 @@ otra. `en/index.html` no se edita a mano: después de cambiar `index.html` o
 los textos de `assets/i18n.js`, se regenera y se sube junto con el resto:
 
 ```bash
-node scripts/build-en.js
+node scripts/build-en.js && node scripts/build-blog.js   (el segundo repone las noticias en inglés de la portada)
 ```
 
 El script falla si a alguna clave le falta la traducción al inglés. Los
@@ -44,6 +51,28 @@ title, description y Open Graph en inglés están al principio del script.
 Tras enviar el formulario, la web lleva a `/gracias/` o `/thank-you/` según
 el idioma (atributo `data-thanks` del `<body>`). Esas URL son las que hay que
 medir como conversión.
+
+## Noticias
+
+Una sola sección, «Noticias» (`/noticias/`, y `/en/news/` en inglés), con dos
+tipos de artículo en `contenido/articulos.json`:
+
+- Historias de taller (`"tipo": "historia"`): relatos con personajes ficticios
+  sobre un problema del día a día. Solo en español, con un aviso al pie.
+- Artículos por módulo: explican cada pieza del sistema. En español y en
+  inglés (textos ingleses bajo la clave `"en"`), enlazados con hreflang.
+
+El listado en inglés solo muestra los artículos traducidos. Para añadir uno:
+escribe la entrada, guarda su foto en `assets/blog/` como `<slug>.jpg` y
+`<slug>.webp` (1200×675) y `<slug>-sm.webp` (640×360), y ejecuta, en este orden:
+
+```
+node scripts/build-en.js && node scripts/build-blog.js
+```
+
+Cada artículo lleva botones para compartir (WhatsApp, LinkedIn, X, email,
+copiar enlace y el menú nativo del móvil) y etiquetas Open Graph con foto,
+para que el enlace salga con imagen, título y resumen al pegarlo.
 
 ## Pendiente de rellenar
 

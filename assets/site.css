@@ -534,7 +534,7 @@ footer .brand-text small{color:var(--lime);}
 }
 
 /* ============================================================
-   BLOG
+   NOTICIAS
    ============================================================ */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 .home-blog{background:var(--paper);padding:0 0 104px;}
@@ -602,28 +602,6 @@ footer .brand-text small{color:var(--lime);}
 .prose blockquote{border-left:4px solid var(--lime);background:var(--mist);border-radius:0 18px 18px 0;padding:22px 28px;font-family:var(--head);font-size:1.2rem;line-height:1.55;color:var(--forest);}
 .article-note{margin-top:40px;font-size:.9rem;color:var(--text-soft);font-style:italic;}
 
-/* Compartir */
-.share{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin:32px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-.share-label{font-family:var(--head);font-weight:500;color:var(--forest);}
-.share-btns{display:flex;flex-wrap:wrap;gap:10px;}
-.share-btn{
-  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-width:44px;height:44px;padding:0 12px;border-radius:999px;
-  background:var(--mist);color:var(--forest);border:0;cursor:pointer;
-  font:500 .92rem var(--head);transition:background .2s,color .2s;
-}
-.share-btn svg{width:20px;height:20px;flex:none;}
-.share-btn:hover{background:var(--forest);color:#fff;}
-.share-btn.wa{background:#25D366;color:#fff;}
-.share-btn.wa:hover{background:#1DA851;}
-.share-btn.native{background:var(--lime);color:var(--forest);padding:0 18px;}
-.share-btn.native[hidden]{display:none;}
-.copy-ok:not(:empty){
-  position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);
-  background:var(--forest);color:#fff;font-size:.8rem;white-space:nowrap;
-  padding:6px 10px;border-radius:8px;
-}
-
 .post-cta{margin:48px 0 0;background:var(--lime);border-radius:28px;padding:44px 40px;text-align:center;}
 .post-cta h2{font-family:var(--head);font-weight:700;font-size:1.8rem;margin-bottom:10px;}
 .post-cta p{max-width:52ch;margin:0 auto 24px;line-height:1.7;}
@@ -637,10 +615,33 @@ footer .brand-text small{color:var(--lime);}
   .article-hero{padding:40px 0 110px;}
   .article-figure{margin-top:-80px;}
   .post-cta{padding:36px 24px;}
-  .share{justify-content:flex-start;}
 }
 .crumbs{justify-content:flex-start;padding:0;}
 .article{background:var(--paper);}
 .article-figure{position:relative;z-index:1;}
 .nav-links a,.brand-text{white-space:nowrap;}
 @media (min-width:1061px) and (max-width:1220px){.nav-links{gap:18px;}.nav-links a{font-size:.94rem;}nav{gap:14px;}}
+/* ---------- COMPARTIR ---------- */
+.share{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.share-label{font-family:var(--head);font-size:.74rem;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--text-soft)}
+.share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.share-b{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--paper);
+  display:inline-flex;align-items:center;justify-content:center;color:var(--forest);cursor:pointer;
+  transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
+.share-b svg{width:17px;height:17px}
+.share-b:hover{background:var(--lime);border-color:var(--lime);color:var(--forest);transform:translateY(-2px)}
+.share-b.ok{background:var(--forest);border-color:var(--forest);color:#fff}
+.share-b.share-native{width:auto;padding:0 16px;gap:8px;font-family:var(--head);font-size:.82rem;font-weight:600}
+.share-done{font-size:.78rem;color:var(--text-soft);word-break:break-all}
+/* sobre fondo oscuro: pie y cabeceras de la sección */
+.share-dark .share-label,.share-footer .share-label{color:var(--on-dark-2)}
+.share-dark .share-b,.share-footer .share-b{background:transparent;border-color:var(--forest-line);color:var(--on-dark)}
+.share-dark .share-b:hover,.share-footer .share-b:hover{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+.share-dark .share-done,.share-footer .share-done{color:var(--on-dark-2)}
+/* cada idioma enseña el enlace a su propia sección de noticias */
+html[lang="en"] .solo-es{display:none}
+html:not([lang="en"]) .solo-en{display:none}
+.article .share{margin:32px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);justify-content:space-between;}
+.article-hero .crumbs a{color:var(--lime);}
+.article-hero .crumbs a:hover{color:#fff;}

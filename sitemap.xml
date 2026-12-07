@@ -1,69 +1,192 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Generado por scripts/build-blog.js. /gracias/ y /thank-you/ no van aquí: llevan noindex. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.tallerdechapaypintura.com/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/"/>
-    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://www.tallerdechapaypintura.com/en/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/"/>
-    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/tres-llamadas-antes-de-las-diez/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/tres-llamadas-antes-de-las-diez/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://www.tallerdechapaypintura.com/noticias/recepcion-con-firma-digital/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/recepcion-con-firma-digital/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/recepcion-con-firma-digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/recepcion-con-firma-digital/"/>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/el-roce-que-ya-estaba-ahi/</loc>
+    <loc>https://www.tallerdechapaypintura.com/en/news/recepcion-con-firma-digital/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/recepcion-con-firma-digital/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/recepcion-con-firma-digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/recepcion-con-firma-digital/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/el-roce-que-ya-estaba-ahi/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/con-la-pistola-en-la-mano/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/peritaje-de-danos-sobre-el-esquema/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/peritaje-de-danos-sobre-el-esquema/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/peritaje-de-danos-sobre-el-esquema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/peritaje-de-danos-sobre-el-esquema/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/peritaje-de-danos-sobre-el-esquema/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/peritaje-de-danos-sobre-el-esquema/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/peritaje-de-danos-sobre-el-esquema/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/peritaje-de-danos-sobre-el-esquema/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/con-la-pistola-en-la-mano/</loc>
     <lastmod>2026-11-19</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/quien-tiene-el-corsa-blanco/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/fotos-y-videos-por-orden-de-trabajo/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/fotos-y-videos-por-orden-de-trabajo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/fotos-y-videos-por-orden-de-trabajo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/fotos-y-videos-por-orden-de-trabajo/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/fotos-y-videos-por-orden-de-trabajo/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/fotos-y-videos-por-orden-de-trabajo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/fotos-y-videos-por-orden-de-trabajo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/fotos-y-videos-por-orden-de-trabajo/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/quien-tiene-el-corsa-blanco/</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/las-fotos-estaban-en-el-movil-de-javi/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/seguimiento-del-estado-de-la-reparacion/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/seguimiento-del-estado-de-la-reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/seguimiento-del-estado-de-la-reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/seguimiento-del-estado-de-la-reparacion/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/seguimiento-del-estado-de-la-reparacion/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/seguimiento-del-estado-de-la-reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/seguimiento-del-estado-de-la-reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/seguimiento-del-estado-de-la-reparacion/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/las-fotos-estaban-en-el-movil-de-javi/</loc>
     <lastmod>2026-11-05</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/la-pizarra-que-se-borro-un-lunes/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/vehiculos-de-cortesia/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/vehiculos-de-cortesia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/vehiculos-de-cortesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/vehiculos-de-cortesia/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/vehiculos-de-cortesia/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/vehiculos-de-cortesia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/vehiculos-de-cortesia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/vehiculos-de-cortesia/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/la-pizarra-que-se-borro-un-lunes/</loc>
     <lastmod>2026-10-29</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/el-parte-que-nadie-encontraba/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/portal-del-cliente-en-tiempo-real/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/portal-del-cliente-en-tiempo-real/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/portal-del-cliente-en-tiempo-real/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/portal-del-cliente-en-tiempo-real/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/portal-del-cliente-en-tiempo-real/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/portal-del-cliente-en-tiempo-real/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/portal-del-cliente-en-tiempo-real/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/portal-del-cliente-en-tiempo-real/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/el-parte-que-nadie-encontraba/</loc>
     <lastmod>2026-10-22</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/esperando-la-pieza/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/asistente-de-ia-por-voz-y-chat/</loc>
+    <lastmod>2026-10-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/asistente-de-ia-por-voz-y-chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/asistente-de-ia-por-voz-y-chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/asistente-de-ia-por-voz-y-chat/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/asistente-de-ia-por-voz-y-chat/</loc>
+    <lastmod>2026-10-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/asistente-de-ia-por-voz-y-chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/asistente-de-ia-por-voz-y-chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/asistente-de-ia-por-voz-y-chat/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/esperando-la-pieza/</loc>
     <lastmod>2026-10-15</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/la-entrega-del-viernes-a-las-siete/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/entrega-y-cierre-del-expediente/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/entrega-y-cierre-del-expediente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/entrega-y-cierre-del-expediente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/entrega-y-cierre-del-expediente/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/en/news/entrega-y-cierre-del-expediente/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tallerdechapaypintura.com/noticias/entrega-y-cierre-del-expediente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tallerdechapaypintura.com/en/news/entrega-y-cierre-del-expediente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tallerdechapaypintura.com/noticias/entrega-y-cierre-del-expediente/"/>
+  </url>
+  <url>
+    <loc>https://www.tallerdechapaypintura.com/noticias/la-entrega-del-viernes-a-las-siete/</loc>
     <lastmod>2026-10-08</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/dos-talleres-una-sola-pantalla/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/dos-talleres-una-sola-pantalla/</loc>
     <lastmod>2026-10-01</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/el-primer-dia-de-lucia/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/el-primer-dia-de-lucia/</loc>
     <lastmod>2026-09-24</lastmod>
   </url>
   <url>
-    <loc>https://www.tallerdechapaypintura.com/blog/el-perito-llega-a-las-once/</loc>
+    <loc>https://www.tallerdechapaypintura.com/noticias/el-perito-llega-a-las-once/</loc>
     <lastmod>2026-09-17</lastmod>
   </url>
 </urlset>

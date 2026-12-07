@@ -1,0 +1,1262 @@
+{
+  "articulos": [
+    {
+      "slug": "tres-llamadas-antes-de-las-diez",
+      "fecha": "2026-12-03",
+      "modulo": "Portal del cliente",
+      "tipo": "historia",
+      "titulo": "Tres llamadas antes de las diez",
+      "resumen": "Marta solo quería saber si su coche estaría listo el jueves. El taller solo quería poder trabajar. El portal del cliente arregló las dos cosas.",
+      "alt": "Mujer preocupada hablando por el móvil",
+      "cuerpo": [
+        {
+          "p": "Son las 9:12 de un martes y el teléfono del mostrador suena por tercera vez. Es Marta, la del Clio gris con la puerta trasera hundida. Llamó el viernes, llamó ayer y ha vuelto a llamar hoy. No está enfadada: está preocupada. Tiene que llevar a su madre al hospital el jueves y necesita saber si contará con su coche o si tiene que buscar otra cosa."
+        },
+        {
+          "p": "Rosa, que lleva la recepción, deja a medias el presupuesto que estaba haciendo, tapa el auricular y grita hacia el fondo: «¡Toni! ¿Cómo va el Clio?». Toni está lijando. No lo oye. Rosa cruza el taller, espera a que pare la lijadora, pregunta, vuelve, coge el teléfono. «Está en preparación, Marta. Si no hay sorpresas, el jueves por la mañana.» Cuatro minutos. Y el presupuesto, por hacer."
+        },
+        {
+          "h2": "El coste que no sale en ninguna factura"
+        },
+        {
+          "p": "Esas llamadas no las cobra nadie, pero se pagan. Cada «¿cómo va lo mío?» interrumpe a dos personas: la que contesta y la que sabe la respuesta. En un taller con quince o veinte coches dentro, son fácilmente veinte o treinta interrupciones al día. Y el cliente tampoco gana nada: sigue sin ver nada, sigue dependiendo de que alguien coja el teléfono."
+        },
+        {
+          "p": "Lo curioso es que la información existe. Toni sabe perfectamente en qué fase está el Clio. El problema es que vive en su cabeza y en el aire del taller, no en un sitio donde Marta pueda mirarla."
+        },
+        {
+          "h2": "El mismo martes, con el portal"
+        },
+        {
+          "p": "Ahora imagina el mismo martes de otra manera. Cuando Marta dejó el coche, firmó la recepción en la tablet y se llevó un enlace privado en el móvil. Sin descargar ninguna aplicación, sin crear usuario ni contraseña."
+        },
+        {
+          "p": "A las 9:12 Marta no llama. Abre el enlace mientras desayuna y ve: **Preparación de pintura**. Debajo, dos fotos de la puerta ya enderezada y aparejada. Y la fecha estimada de entrega: **jueves, 10:00**. Cierra el móvil y sigue con su día."
+        },
+        {
+          "p": "Cuando Toni termina y mueve el coche a la cabina, cambia el estado desde la tablet del taller. Es un toque. Marta lo verá la próxima vez que mire. Rosa no se entera, porque no hace falta: está terminando el presupuesto."
+        },
+        {
+          "cita": "El cliente no quiere hablar con el taller. Quiere saber cómo va su coche. Son cosas distintas."
+        },
+        {
+          "h2": "Lo que cambia de verdad"
+        },
+        {
+          "p": "El portal no elimina las llamadas: elimina las llamadas que no aportan nada. Si Marta llama ahora, es para preguntar algo que de verdad necesita una persona, como si pueden cambiar también el piloto o si la factura puede ir a nombre de su empresa. Esas llamadas valen la pena."
+        },
+        {
+          "p": "Y hay un efecto que no se ve el primer día: la confianza. Un cliente que puede mirar cuando quiera no siente que le estén escondiendo nada. Las fotos del avance hacen más por la imagen del taller que cualquier anuncio."
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, cada reparación genera su enlace al hacer la recepción. El cliente ve la fase actual, las fotos que el taller decide compartir y la fecha estimada, que se actualiza si algo cambia. El taller sigue trabajando como siempre; simplemente, deja de repetir lo que ya sabe."
+        }
+      ]
+    },
+    {
+      "slug": "recepcion-con-firma-digital",
+      "fecha": "2026-12-01",
+      "modulo": "Recepción y firma digital",
+      "titulo": "La recepción con firma digital: qué cambia cuando el parte deja de ser papel",
+      "resumen": "El parte de entrada en papel se pierde, se archiva mal y no sirve ante una reclamación. Así funciona la recepción firmada en tablet y qué queda registrado.",
+      "cuerpo": [
+        {
+          "p": "La recepción es el momento más delicado del día en un taller de chapa y pintura, y suele ser el peor documentado. El cliente tiene prisa, el mostrador está lleno y el parte se rellena a mano en dos minutos. Semanas después, si hay discusión sobre un golpe que ya venía de antes, ese papel es toda la prueba que existe."
+        },
+        {
+          "h2": "Qué se firma exactamente"
+        },
+        {
+          "p": "En la recepción digital el cliente firma en la tablet o en su propio móvil, y la firma no viaja sola: queda unida a la fecha, la hora y el expediente concreto que se está firmando. Es decir, no se guarda «una firma», se guarda la conformidad de esa persona con ese estado del vehículo en ese momento."
+        },
+        {
+          "p": "El parte incluye la matrícula, los datos del cliente, los del seguro si lo hay, los daños marcados y las fotos tomadas en ese instante. Todo entra en la ficha del vehículo antes de que el coche se mueva del mostrador."
+        },
+        {
+          "h2": "Por qué importa cuando llega una reclamación"
+        },
+        {
+          "p": "La diferencia entre discutir y zanjar es tener el expediente completo en un mismo sitio. Ante una reclamación puedes mostrar el parte firmado, las fotos del estado de entrada con su hora, los daños que se marcaron y todo lo que pasó después. No hay que buscar en una carpeta ni en el móvil de nadie."
+        },
+        {
+          "ul": [
+            "El parte queda sellado y con fecha, sin posibilidad de rellenarlo «luego».",
+            "Las fotos de entrada se guardan con el parte, no en una galería aparte.",
+            "El cliente recibe su copia sin que nadie tenga que fotocopiar nada."
+          ]
+        },
+        {
+          "h2": "Lo que gana el mostrador"
+        },
+        {
+          "p": "El efecto práctico más inmediato no es legal, es de tiempo. Una recepción bien hecha en papel lleva varios minutos y acaba archivada en un sitio del que nadie se acuerda. En tablet, los datos del cliente que ya existe se recuperan por matrícula y el parte se cierra con la firma. Lo que antes era rellenar, fotocopiar y archivar pasa a ser un paso."
+        },
+        {
+          "p": "Y hay un efecto secundario que los talleres valoran más de lo esperado: el cliente percibe orden. Firmar en una pantalla, recibir la copia al momento y saber que su coche ya tiene un expediente abierto transmite otra cosa que un papel con bolígrafo."
+        }
+      ],
+      "en": {
+        "modulo": "Check-in",
+        "titulo": "Digital check-in: what changes when the form stops being paper",
+        "resumen": "Paper check-in forms go missing, get filed badly and are useless when a claim arrives. Here is how a check-in signed on a tablet works and what ends up on record.",
+        "cuerpo": [
+          {
+            "p": "Check-in is the most delicate moment of the day in a body shop, and usually the worst documented. The customer is in a hurry, the front desk is busy and the form gets filled in by hand in two minutes. Weeks later, if there is an argument about a dent that was already there, that piece of paper is all the evidence there is."
+          },
+          {
+            "h2": "What exactly gets signed"
+          },
+          {
+            "p": "In a digital check-in the customer signs on the tablet or on their own phone, and the signature does not travel alone: it is bound to the date, the time and the specific file being signed. You are not storing «a signature», you are storing that person's agreement with that condition of that vehicle at that moment."
+          },
+          {
+            "p": "The form carries the plate, the customer details, the insurer if there is one, the damage marked and the photos taken right then. All of it is on the vehicle record before the car leaves the front desk."
+          },
+          {
+            "h2": "Why it matters when a claim arrives"
+          },
+          {
+            "p": "The difference between arguing and settling is having the complete file in one place. When a claim comes in you can show the signed form, the arrival photos with their timestamp, the damage that was marked and everything that happened afterwards. Nobody has to dig through a folder or somebody's phone."
+          },
+          {
+            "ul": [
+              "The form is sealed and timestamped, with no way to fill it in «later».",
+              "Arrival photos are stored with the form, not in a separate gallery.",
+              "The customer gets their copy without anyone photocopying anything."
+            ]
+          },
+          {
+            "h2": "What the front desk gains"
+          },
+          {
+            "p": "The most immediate effect is not legal, it is time. A check-in done properly on paper takes several minutes and ends up filed somewhere nobody remembers. On a tablet, an existing customer's details come back from the plate and the form closes with the signature. What used to be fill in, photocopy and file becomes a single step."
+          },
+          {
+            "p": "And there is a side effect that shops value more than they expect: the customer perceives order. Signing on a screen, getting the copy straight away and knowing their car already has a file open says something a biro and a sheet of paper do not."
+          }
+        ],
+        "alt": "Customer filling in the check-in form at a workshop"
+      },
+      "alt": "Clienta rellenando el parte de recepción en un taller"
+    },
+    {
+      "slug": "el-roce-que-ya-estaba-ahi",
+      "fecha": "2026-11-26",
+      "modulo": "Peritaje de daños",
+      "tipo": "historia",
+      "titulo": "El roce que ya estaba ahí",
+      "resumen": "Un cliente recoge su coche, rodea el paragolpes y señala un roce: «Esto no lo tenía». Sin un esquema de daños firmado, es su palabra contra la tuya.",
+      "alt": "Mecánico examinando con una linterna el paragolpes delantero de un coche",
+      "cuerpo": [
+        {
+          "p": "Viernes, 18:40. El último cliente del día viene a por su Audi. Se ha cambiado la aleta trasera derecha y el trabajo ha quedado impecable. Paco, el encargado, está orgulloso. El cliente da una vuelta al coche despacio, se agacha junto al paragolpes delantero y pasa el dedo por un roce de un palmo."
+        },
+        {
+          "p": "—Esto no lo tenía cuando lo traje."
+        },
+        {
+          "p": "Paco está casi seguro de que sí lo tenía. Casi. Recuerda vagamente haberlo visto al recibir el coche, pero el parte de entrada dice solo «golpe aleta trasera derecha». Nadie apuntó lo demás. Nadie hizo una foto del frontal."
+        },
+        {
+          "h2": "Diez minutos que valen cuatrocientos euros"
+        },
+        {
+          "p": "Lo que pasa después lo conoce cualquier taller. O discutes con un cliente que ya está molesto, con el riesgo de perderlo y de que lo cuente, o te comes el retoque del paragolpes para cerrar el tema. Cuatrocientos euros de materiales y horas por un daño que, muy probablemente, no hiciste tú."
+        },
+        {
+          "p": "El problema no es la honestidad de nadie. El cliente puede creer de verdad que el roce es nuevo: la gente no mira su coche con lupa todos los días. El problema es que no hay prueba de cómo entró el coche."
+        },
+        {
+          "h2": "Marcar en la recepción, no recordar en la entrega"
+        },
+        {
+          "p": "La solución no es complicada, pero tiene que ser rápida, porque a primera hora de un lunes nadie tiene diez minutos para rellenar un formulario largo. Por eso en Taller de Chapa y Pintura los daños se marcan tocando sobre un esquema del vehículo en la tablet: aquí un golpe, aquí un rayón, aquí una deformación. Para cada marca eliges el tipo y la gravedad, y puedes adjuntar una foto en el momento."
+        },
+        {
+          "p": "Dar la vuelta al coche marcando lo que se ve lleva un par de minutos. Al terminar, el cliente revisa el esquema en la misma pantalla y firma. Fecha, hora y firma quedan unidas a ese esquema concreto y a esas fotos."
+        },
+        {
+          "cita": "Lo que no se marca en la recepción no existe. Lo que se marca y se firma, no se discute."
+        },
+        {
+          "h2": "El mismo viernes, con el esquema"
+        },
+        {
+          "p": "Volvamos al Audi. El cliente señala el roce. Paco saca la tablet, abre la orden y gira la pantalla: en el esquema de entrada hay un punto amarillo justo en el paragolpes delantero, «rayón leve, 15 cm», con su foto del día que entró y la firma del cliente debajo."
+        },
+        {
+          "p": "No hace falta discutir. El cliente mira la foto, se ríe un poco —«anda, pues es verdad, eso fue en el parking del súper»— y hasta pregunta cuánto costaría arreglarlo. Lo que iba a ser un conflicto termina en un presupuesto nuevo."
+        },
+        {
+          "h2": "También protege al cliente"
+        },
+        {
+          "p": "El esquema no es un arma contra el cliente. Funciona en las dos direcciones: si el taller daña algo durante la reparación, también quedará claro, y eso obliga a trabajar con cuidado. Los clientes lo perciben. Ver que alguien revisa tu coche con atención al recibirlo da tranquilidad."
+        },
+        {
+          "p": "Y cuando hay aseguradora de por medio, un esquema de daños con fotos y firma de entrada es exactamente lo que cualquier perito agradece encontrar."
+        }
+      ]
+    },
+    {
+      "slug": "peritaje-de-danos-sobre-el-esquema",
+      "fecha": "2026-11-24",
+      "modulo": "Peritaje de daños",
+      "titulo": "Marcar los daños sobre el esquema del vehículo en vez de describirlos",
+      "resumen": "«Golpe en aleta delantera izquierda» significa una cosa para quien lo escribe y otra para quien lo lee. Marcar sobre un esquema visual elimina esa ambigüedad.",
+      "cuerpo": [
+        {
+          "p": "Describir daños con palabras es una fuente inagotable de malentendidos. «Roce en el paragolpes» puede ser un arañazo superficial o una pieza para sustituir, y entre quien recibe el coche y quien lo repara hay casi siempre una interpretación de por medio."
+        },
+        {
+          "h2": "Tipo, zona y gravedad, en segundos"
+        },
+        {
+          "p": "El peritaje sobre esquema funciona al revés: en lugar de escribir, se toca. Se marca el punto exacto sobre una silueta del vehículo y se elige el tipo de daño, la zona y la gravedad. Lo que queda no es una frase, es un dato estructurado que el chapista, el pintor y el administrativo leen igual."
+        },
+        {
+          "p": "Eso también significa que se puede contar. Cuántos vehículos entran con daño en un mismo panel, qué tipo de reparación se repite, qué zonas se subestiman al presupuestar. Con texto libre esa información es irrecuperable; con marcas sobre esquema, está ahí desde el primer día."
+        },
+        {
+          "h2": "El esquema no sustituye a las fotos"
+        },
+        {
+          "p": "Conviene decirlo claro, porque es un error habitual: el esquema ordena, las fotos prueban. El esquema permite que todo el taller entienda el alcance de un vistazo; las fotos y los vídeos son lo que sostiene una reclamación. Van juntos en el mismo expediente y por eso se documentan en el mismo paso."
+        },
+        {
+          "h2": "Qué cambia en el presupuesto"
+        },
+        {
+          "p": "Cuando el daño está marcado con tipo y gravedad, presupuestar deja de depender de la memoria de quien recibió el coche. El que prepara la valoración ve exactamente lo mismo que vio el de recepción, y las diferencias entre lo presupuestado y lo realmente reparado se reducen."
+        },
+        {
+          "p": "No elimina las sorpresas —en chapa siempre aparece algo al desmontar—, pero quita del medio las que venían simplemente de no habernos entendido."
+        }
+      ],
+      "en": {
+        "modulo": "Damage assessment",
+        "titulo": "Mark damage on the vehicle diagram instead of describing it",
+        "resumen": "«Dent on the front left wing» means one thing to whoever writes it and another to whoever reads it. Marking on a visual diagram removes that ambiguity.",
+        "cuerpo": [
+          {
+            "p": "Describing damage in words is an endless source of misunderstanding. «Scuff on the bumper» could be a surface scratch or a panel to replace, and between the person taking the car in and the person repairing it there is almost always an interpretation."
+          },
+          {
+            "h2": "Type, area and severity, in seconds"
+          },
+          {
+            "p": "Diagram-based assessment works the other way round: instead of writing, you tap. You mark the exact point on a silhouette of the vehicle and pick the type of damage, the area and the severity. What you are left with is not a sentence, it is structured data that the panel beater, the painter and the office all read the same way."
+          },
+          {
+            "p": "That also means it can be counted. How many vehicles come in damaged on the same panel, which repair keeps repeating, which areas get underestimated when quoting. With free text that information is unrecoverable; with marks on a diagram it is there from day one."
+          },
+          {
+            "h2": "The diagram does not replace photos"
+          },
+          {
+            "p": "Worth saying plainly, because it is a common mistake: the diagram organises, the photos prove. The diagram lets the whole shop grasp the scope at a glance; photos and video are what hold up a claim. They belong to the same file, which is why they are captured in the same step."
+          },
+          {
+            "h2": "What changes in the quote"
+          },
+          {
+            "p": "When damage is marked with type and severity, quoting stops depending on the memory of whoever took the car in. Whoever prepares the valuation sees exactly what the front desk saw, and the gap between what was quoted and what was actually repaired narrows."
+          },
+          {
+            "p": "It does not remove surprises — in bodywork something always turns up once you start stripping — but it removes the ones that came simply from not having understood each other."
+          }
+        ],
+        "alt": "Technician taking notes while inspecting a vehicle"
+      },
+      "alt": "Operario tomando notas mientras revisa un vehículo"
+    },
+    {
+      "slug": "con-la-pistola-en-la-mano",
+      "fecha": "2026-11-19",
+      "modulo": "Asistente de IA",
+      "tipo": "historia",
+      "titulo": "Con la pistola en la mano",
+      "resumen": "Iván está en la cabina, con el traje, la mascarilla y la pistola cargada. Alguien pregunta por un coche. Esta es la historia de cómo respondió sin quitarse los guantes.",
+      "alt": "Pintor con traje y mascarilla pintando un coche con pistola en la cabina",
+      "cuerpo": [
+        {
+          "p": "Iván es el pintor. Cuando está en la cabina, está en otro mundo: traje blanco, mascarilla, guantes de nitrilo y una pistola que no admite pausas a medias. Una segunda mano mal dada se nota durante años."
+        },
+        {
+          "p": "Por eso le saca de quicio que, justo en ese momento, alguien asome la cabeza por la puerta: «Iván, ¿el Golf negro sale hoy o mañana? Que está el cliente al teléfono». Iván no puede consultar nada. No puede tocar una tablet con los guantes llenos de pintura. Así que contesta de memoria, «creo que mañana», y sigue. Y a veces, la memoria falla."
+        },
+        {
+          "h2": "Las manos ocupadas son la norma, no la excepción"
+        },
+        {
+          "p": "En un taller, casi nadie tiene las manos libres. El chapista está con el martillo, el mecánico tiene grasa hasta los codos y el preparador lleva la lijadora en la mano. La información está en un sistema, pero el sistema pide dedos limpios y atención. Y eso, en mitad de un trabajo, no lo tiene nadie."
+        },
+        {
+          "p": "El resultado es que la gente pregunta en voz alta y responde de memoria. Funciona casi siempre. El «casi» es donde se pierden las entregas y la confianza."
+        },
+        {
+          "h2": "Preguntar como se pregunta en un taller"
+        },
+        {
+          "p": "El asistente de IA de Taller de Chapa y Pintura está pensado para eso: para preguntar hablando, como le preguntarías a un compañero. «¿Cómo va el 4521 KLM?» «¿Qué coches salen mañana?» «¿Tenemos libre algún coche de cortesía el jueves?» El asistente consulta el sistema y responde en voz alta o por escrito, con el dato real, no con el que alguien recuerda."
+        },
+        {
+          "p": "Iván ya no contesta de memoria. Con la tablet en el soporte de la pared, junto a la cabina, dice en voz alta: «¿El Golf negro cuándo sale?». Y la respuesta llega sola: «El 7890 HJK está en pintura, con entrega prevista mañana a las doce». Iván repite el dato hacia la puerta y sigue pintando."
+        },
+        {
+          "cita": "No se trata de hablar con una máquina. Se trata de no tener que soltar lo que tienes en las manos."
+        },
+        {
+          "h2": "También escribe lo que nadie quiere escribir"
+        },
+        {
+          "p": "El asistente no solo responde. Redactar el parte de recepción con buena letra, resumir lo que se le ha hecho a un coche para la factura o preparar el texto de un aviso al cliente son tareas que se quedan siempre para el final del día, cuando ya no apetece. El asistente prepara un borrador con lo que hay en la orden y la persona lo revisa y lo da por bueno."
+        },
+        {
+          "p": "Ojo: siempre hay alguien que revisa. El asistente propone; el taller decide. Un parte o un mensaje a un cliente no sale sin que alguien lo haya leído."
+        },
+        {
+          "h2": "Incluido, no como extra"
+        },
+        {
+          "p": "Muchos programas de gestión venden la inteligencia artificial como un módulo aparte, con su cuota. En Taller de Chapa y Pintura viene incluida en el plan Profesional. Y si el taller prefiere usar su propia cuenta de un proveedor de IA, también puede hacerlo sin coste añadido."
+        },
+        {
+          "p": "Al final, lo importante no es la tecnología, sino que Iván termine la segunda mano sin interrupciones y que el cliente del Golf reciba un dato correcto a la primera."
+        }
+      ]
+    },
+    {
+      "slug": "fotos-y-videos-por-orden-de-trabajo",
+      "fecha": "2026-11-17",
+      "modulo": "Fotos y vídeos",
+      "titulo": "Fotos y vídeos atados a la orden, no al móvil de quien las hizo",
+      "resumen": "Las fotos del antes y el después suelen acabar repartidas entre varios teléfonos y WhatsApp. Si no están en la orden, para una reclamación es como si no existieran.",
+      "cuerpo": [
+        {
+          "p": "Casi todos los talleres hacen fotos. El problema no es ese: es dónde acaban. Repartidas entre el móvil del jefe de taller, el de recepción y algún grupo de WhatsApp, sin fecha fiable y sin forma de saber a qué vehículo corresponde la del fondo borroso."
+        },
+        {
+          "h2": "El criterio: la foto pertenece a la orden"
+        },
+        {
+          "p": "Cada imagen y cada vídeo se suben desde el móvil o la tablet directamente a la orden de trabajo del vehículo. No a una galería general que luego hay que clasificar: a la orden. Y con la fase en la que se tomaron, de modo que el expediente cuenta por sí solo la historia de la reparación."
+        },
+        {
+          "ul": [
+            "Estado de entrada, antes de tocar nada.",
+            "Daño oculto que aparece al desmontar, que es la foto que más discusiones evita.",
+            "Fases intermedias: preparación, cabina, montaje.",
+            "Estado final, antes de la entrega."
+          ]
+        },
+        {
+          "h2": "El daño oculto es la foto que más se agradece"
+        },
+        {
+          "p": "La conversación difícil con un cliente rara vez es por el daño visible: es por lo que aparece al desmontar y encarece el presupuesto. Enseñar la foto del momento exacto en que se descubrió, con su fecha, convierte una discusión en una explicación."
+        },
+        {
+          "h2": "Y de paso alimenta el portal del cliente"
+        },
+        {
+          "p": "Hay un beneficio que no se busca y que acaba siendo el más visible: esas mismas fotos son las que ve el cliente en su portal. Documentar deja de ser una tarea administrativa que nadie quiere hacer y pasa a ser lo que mantiene al cliente informado sin una sola llamada."
+        },
+        {
+          "p": "Cuando el equipo entiende esa relación, las fotos empiezan a subirse solas. Es un cambio de hábito que cuesta dos semanas y que luego nadie quiere deshacer."
+        }
+      ],
+      "en": {
+        "modulo": "Documentation",
+        "titulo": "Photos and video attached to the job, not to the phone that took them",
+        "resumen": "Before-and-after photos usually end up spread across several phones and WhatsApp. If they are not on the job, for a claim it is as if they did not exist.",
+        "cuerpo": [
+          {
+            "p": "Almost every shop takes photos. That is not the problem: where they end up is. Scattered across the manager's phone, the front desk's phone and some WhatsApp group, with no reliable date and no way of telling which vehicle the blurry one in the background belongs to."
+          },
+          {
+            "h2": "The rule: the photo belongs to the job"
+          },
+          {
+            "p": "Every image and every video uploads from the phone or tablet straight onto the vehicle's work order. Not to a general gallery that someone has to sort out later: onto the order. And with the stage it was taken at, so the file tells the story of the repair on its own."
+          },
+          {
+            "ul": [
+              "Arrival condition, before anything is touched.",
+              "Hidden damage found on stripping, which is the photo that prevents the most arguments.",
+              "Intermediate stages: preparation, booth, reassembly.",
+              "Final condition, before handover."
+            ]
+          },
+          {
+            "h2": "Hidden damage is the photo people thank you for"
+          },
+          {
+            "p": "The difficult conversation with a customer is rarely about visible damage: it is about what appears on stripping and pushes the quote up. Showing the photo of the exact moment it was found, with its date, turns an argument into an explanation."
+          },
+          {
+            "h2": "And it feeds the customer portal"
+          },
+          {
+            "p": "There is a benefit nobody goes looking for that ends up being the most visible: those same photos are what the customer sees in their portal. Documenting stops being admin that nobody wants to do and becomes the thing that keeps the customer informed without a single phone call."
+          },
+          {
+            "p": "Once the team sees that connection, the photos start uploading themselves. It is a habit that takes a fortnight to build and that nobody then wants to give up."
+          }
+        ],
+        "alt": "Mechanic holding a tablet next to a car engine"
+      },
+      "alt": "Mecánico con una tablet junto al motor de un coche"
+    },
+    {
+      "slug": "quien-tiene-el-corsa-blanco",
+      "fecha": "2026-11-12",
+      "modulo": "Vehículos de cortesía",
+      "tipo": "historia",
+      "titulo": "¿Quién tiene el Corsa blanco?",
+      "resumen": "El taller tiene cuatro coches de cortesía. Esta mañana solo encuentran tres. Una historia sobre llaves, multas y una libreta que nadie actualiza.",
+      "alt": "Clienta entregando las llaves de su coche a un mecánico en el taller",
+      "cuerpo": [
+        {
+          "p": "Lunes, 8:30. Una clienta deja su coche para una reparación de tres días y Alberto, el jefe de taller, le ofrece un coche de cortesía. Va al tablero de las llaves. Están las del Ibiza, las del C3 y las del Sandero. Las del Corsa blanco, no."
+        },
+        {
+          "p": "—¿Alguien sabe quién tiene el Corsa?"
+        },
+        {
+          "p": "Silencio. Se mira la libreta de cortesías, que vive en un cajón del mostrador. La última anotación del Corsa es de hace tres semanas: «Sr. Medina, 12/10». No hay fecha de devolución. ¿Lo devolvió y nadie lo apuntó? ¿Lo sigue teniendo? ¿Se lo llevó otro cliente después?"
+        },
+        {
+          "h2": "La flota invisible"
+        },
+        {
+          "p": "Los coches de cortesía son un servicio que el cliente valora mucho y que el taller paga caro: seguro, mantenimiento, impuestos y desgaste. Y sin embargo, en muchos talleres se gestionan con una libreta, una hoja de cálculo que nadie abre o, directamente, de memoria."
+        },
+        {
+          "p": "Los problemas aparecen siempre igual. Un coche que se da por disponible y no lo está. Una multa que llega dos meses después y no se sabe a quién corresponde. Un depósito que vuelve vacío y nadie apuntó cómo salió. Kilómetros que no cuadran. Un cliente que lo tiene una semana más de lo pactado porque nadie lo reclamó."
+        },
+        {
+          "h2": "La cortesía, atada a la reparación"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, el coche de cortesía no se apunta aparte: se asigna desde la propia orden de reparación. Al hacer la recepción, si el cliente necesita coche, eliges uno de los disponibles y queda unido a esa reparación concreta."
+        },
+        {
+          "p": "En la entrega del coche de cortesía se registran los kilómetros, el combustible y su estado, con fotos si hace falta, y el cliente firma. Cuando lo devuelve, se hace lo mismo. Si llega con un rasguño nuevo, está documentado. Si llega con el depósito vacío, también."
+        },
+        {
+          "cita": "Un coche de cortesía sin registro es un coche que el taller presta a ciegas."
+        },
+        {
+          "h2": "Saber, de un vistazo, qué hay en la calle"
+        },
+        {
+          "p": "Lo más útil es lo más simple: una pantalla con los coches de la flota y su estado. Disponible, prestado (a quién y desde cuándo) o en el taller. Si un coche lleva prestado más de lo previsto, se ve. Si una multa llega con fecha y hora, se sabe quién lo conducía."
+        },
+        {
+          "p": "Volvamos al lunes por la mañana. Alberto abre la flota en la tablet: el Corsa blanco está prestado al cliente del Megane que entró el jueves, con devolución prevista para hoy a mediodía. Misterio resuelto en diez segundos. A la clienta le da el C3, lo registra en dos toques y ella sale del taller antes de las nueve menos veinte."
+        },
+        {
+          "h2": "Un servicio que deja de ser un problema"
+        },
+        {
+          "p": "Ofrecer coche de cortesía debería ser una ventaja frente a la competencia, no una fuente de dolores de cabeza. Cuando la flota está controlada, el taller puede ofrecerlo con tranquilidad, sabe cuántos coches necesita realmente y deja de perder dinero en multas, depósitos y arañazos que nadie sabe de dónde vienen."
+        }
+      ]
+    },
+    {
+      "slug": "seguimiento-del-estado-de-la-reparacion",
+      "fecha": "2026-11-10",
+      "modulo": "Seguimiento de estado",
+      "titulo": "Seguimiento por fases: que todo el taller sepa dónde está cada coche",
+      "resumen": "Peritaje, chapa, pintura, montaje, control. Cuando el estado de cada vehículo es visible para todos, desaparecen las vueltas al taller a preguntar.",
+      "cuerpo": [
+        {
+          "p": "En un taller mediano hay en cualquier momento entre quince y treinta vehículos en curso. Saber dónde está cada uno suele depender de una pizarra, de la memoria del jefe de taller o de ir a mirar. Las tres opciones fallan justo cuando más falta hace: cuando llama un cliente o un perito."
+        },
+        {
+          "h2": "Fases, no porcentajes inventados"
+        },
+        {
+          "p": "El seguimiento se organiza por fases reales del trabajo —peritaje, espera de pieza, chapa, preparación, cabina de pintura, montaje, control de calidad— y no por un porcentaje que alguien tiene que estimar. Cada cambio de fase lo hace quien ejecuta el trabajo, desde su puesto, y queda con su hora."
+        },
+        {
+          "p": "Esa decisión tiene una consecuencia importante: el dato es fiable porque lo introduce quien lo sabe, en el momento en que ocurre, y no una persona que al final del día reconstruye lo que cree que ha pasado."
+        },
+        {
+          "h2": "Lo que se ve cuando hay histórico"
+        },
+        {
+          "p": "Después de unos meses aparecen cosas que antes se intuían. Dónde se acumulan los vehículos, cuántos días se pierden de media esperando piezas, qué fase se come el plazo cuando una entrega se retrasa. Son los números con los que se negocia con proveedores y con los que se promete una fecha sin cruzar los dedos."
+        },
+        {
+          "h2": "Menos interrupciones"
+        },
+        {
+          "p": "El efecto diario es más prosaico. Recepción deja de bajar al taller a preguntar, el jefe de taller deja de ser el único que sabe, y la información que antes vivía en una conversación pasa a estar en una pantalla que cualquiera puede mirar."
+        }
+      ],
+      "en": {
+        "modulo": "Tracking",
+        "titulo": "Stage tracking: so the whole shop knows where every car is",
+        "resumen": "Assessment, bodywork, paint, reassembly, quality check. When each vehicle's stage is visible to everyone, the trips down to the shop floor to ask stop.",
+        "cuerpo": [
+          {
+            "p": "A mid-sized shop has between fifteen and thirty vehicles in progress at any moment. Knowing where each one is usually depends on a whiteboard, on the workshop manager's memory, or on walking over to look. All three fail exactly when it matters most: when a customer or an assessor calls."
+          },
+          {
+            "h2": "Stages, not invented percentages"
+          },
+          {
+            "p": "Tracking is organised around the real stages of the work — assessment, waiting on parts, bodywork, preparation, paint booth, reassembly, quality check — and not around a percentage somebody has to estimate. Each change of stage is made by whoever does the work, from their own station, and is timestamped."
+          },
+          {
+            "p": "That choice has an important consequence: the data is reliable because it is entered by the person who knows, at the moment it happens, rather than by someone reconstructing at the end of the day what they think went on."
+          },
+          {
+            "h2": "What shows up once there is history"
+          },
+          {
+            "p": "After a few months things appear that were only hunches before. Where vehicles pile up, how many days on average are lost waiting for parts, which stage eats the schedule when a handover slips. These are the numbers you negotiate with suppliers on, and the ones that let you promise a date without crossing your fingers."
+          },
+          {
+            "h2": "Fewer interruptions"
+          },
+          {
+            "p": "The day-to-day effect is more mundane. The front desk stops walking down to ask, the workshop manager stops being the only one who knows, and information that used to live in a conversation now lives on a screen anyone can look at."
+          }
+        ],
+        "alt": "Two mechanics checking a car on the lift"
+      },
+      "alt": "Dos mecánicos revisando un coche en el elevador"
+    },
+    {
+      "slug": "las-fotos-estaban-en-el-movil-de-javi",
+      "fecha": "2026-11-05",
+      "modulo": "Fotos y vídeos",
+      "tipo": "historia",
+      "titulo": "Las fotos estaban en el móvil de Javi",
+      "resumen": "La aseguradora pide las fotos del estado de entrada. Las hizo Javi. Javi está de vacaciones en Cádiz. Una historia sobre dónde deberían vivir las fotos de un taller.",
+      "alt": "Operario del taller usando el móvil junto a un coche",
+      "cuerpo": [
+        {
+          "p": "Javi es de los buenos. Cada vez que entra un coche con un golpe, le hace fotos desde todos los ángulos. Es meticuloso, ordenado y responsable. El único problema es que las fotos las hace con su móvil personal."
+        },
+        {
+          "p": "Un martes de agosto, la aseguradora de un cliente pide las fotos del estado de entrada de un Kuga para cerrar el expediente. Las hizo Javi, claro. Y Javi está en Cádiz, con el móvil en el fondo de una mochila y la cobertura justa."
+        },
+        {
+          "h2": "El taller tiene miles de fotos y ninguna a mano"
+        },
+        {
+          "p": "Si preguntas en cualquier taller dónde están las fotos de un coche, la respuesta suele ser una de estas: en el móvil de quien las hizo, en un grupo de WhatsApp con cientos de mensajes, en una carpeta del ordenador del mostrador llamada «fotos varias» o en una mezcla de las tres."
+        },
+        {
+          "p": "Las fotos son la memoria del taller. Demuestran cómo entró un coche, qué se hizo, cómo salió. Sirven ante una reclamación, ante un perito y ante un cliente desconfiado. Pero solo sirven si se encuentran cuando hacen falta."
+        },
+        {
+          "h2": "El problema no es hacer fotos, es dónde terminan"
+        },
+        {
+          "p": "Nadie en el taller necesita que le convenzan de hacer fotos. Lo que falta es que cada foto acabe automáticamente en el sitio correcto: en la orden del coche al que pertenece, con su fecha y su fase."
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, las fotos y los vídeos se hacen desde la propia orden de trabajo, con la tablet o el móvil del taller. No hay que pasarlas a ningún sitio ni renombrarlas. Quedan asociadas a ese vehículo, a esa reparación y a ese momento: entrada, desmontaje, chapa, aparejo, pintura, montaje y entrega."
+        },
+        {
+          "cita": "Una foto que no se encuentra cuando hace falta es como no haberla hecho."
+        },
+        {
+          "h2": "El mismo martes de agosto, con las fotos en su sitio"
+        },
+        {
+          "p": "La aseguradora pide las fotos del Kuga. Ana, en el mostrador, busca la matrícula, abre la orden y ahí están las catorce fotos que Javi hizo el día de la entrada, más las del proceso. Las descarga y las envía. Tres minutos. Javi sigue en Cádiz, sin enterarse de nada, que es exactamente como deberían ser unas vacaciones."
+        },
+        {
+          "h2": "Fotos que también ve el cliente"
+        },
+        {
+          "p": "Hay un uso que muchos talleres descubren después: compartir con el cliente algunas fotos del avance. No todas, solo las que el taller elige. Ver su puerta enderezada, aparejada o recién salida de la cabina tranquiliza al cliente más que cualquier explicación por teléfono. Y muestra el trabajo que normalmente nadie ve."
+        },
+        {
+          "h2": "Y los móviles personales, para lo personal"
+        },
+        {
+          "p": "Hay otro beneficio menos evidente: cuando las fotos de clientes ya no viven en móviles personales, el taller cumple mucho mejor con la protección de datos. Las fotos de una matrícula, un interior o una documentación no deberían viajar a Cádiz en una mochila."
+        }
+      ]
+    },
+    {
+      "slug": "vehiculos-de-cortesia",
+      "fecha": "2026-11-03",
+      "modulo": "Vehículos de cortesía",
+      "titulo": "Vehículos de cortesía: saber en todo momento quién tiene cada llave",
+      "resumen": "Una flota de sustitución sin registro acaba en llamadas para localizar coches, multas sin asignar y vehículos parados que se creían ocupados.",
+      "cuerpo": [
+        {
+          "p": "La flota de cortesía empieza siendo dos coches y una libreta. Funciona hasta que son seis, y entonces aparecen los problemas de siempre: nadie sabe si el Corsa está libre, llega una multa de hace tres semanas y no consta quién lo llevaba, y un vehículo lleva nueve días fuera por una reparación que se entregó el martes pasado."
+        },
+        {
+          "h2": "Asignar es atar dos cosas"
+        },
+        {
+          "p": "Un vehículo de cortesía se asigna siempre a una reparación concreta, no a un cliente suelto. Esa relación es la que permite que el sistema sepa que, cuando esa reparación se entrega, el coche de sustitución debería volver — y avisar si no ha vuelto."
+        },
+        {
+          "p": "En la entrega y en la devolución se registran kilómetros, nivel de combustible y estado. Es el mismo criterio que con el vehículo del cliente: lo que no está documentado, no ocurrió."
+        },
+        {
+          "h2": "Disponibilidad real"
+        },
+        {
+          "p": "Con los datos en un sitio, la pregunta «¿tenemos coche para mañana?» tiene respuesta sin llamar a nadie. Y la pregunta incómoda —cuánto nos cuesta la flota y cuánto se usa de verdad— también: días ocupados frente a días parados, por vehículo."
+        },
+        {
+          "ul": [
+            "Quién tiene cada vehículo y desde cuándo.",
+            "Kilómetros y combustible en entrega y devolución.",
+            "Aviso cuando la reparación se entregó y el coche de cortesía sigue fuera.",
+            "Ocupación real de la flota a lo largo del mes."
+          ]
+        },
+        {
+          "p": "No es el módulo más vistoso, pero suele ser el que antes se nota en dinero."
+        }
+      ],
+      "en": {
+        "modulo": "Courtesy vehicles",
+        "titulo": "Courtesy cars: knowing who has which key at any moment",
+        "resumen": "A replacement fleet with no record ends in phone calls to track cars down, fines nobody can assign and vehicles sitting idle that everyone thought were out.",
+        "cuerpo": [
+          {
+            "p": "The courtesy fleet starts as two cars and a notebook. That works until there are six, and then the usual problems show up: nobody knows whether the Corsa is free, a fine arrives for something three weeks ago with no record of who was driving, and one vehicle has been out for nine days on a repair that was handed over last Tuesday."
+          },
+          {
+            "h2": "Assigning means tying two things together"
+          },
+          {
+            "p": "A courtesy vehicle is always assigned to a specific repair, not to a customer in the abstract. That link is what lets the system know that when the repair is handed over, the replacement car should come back — and flag it when it has not."
+          },
+          {
+            "p": "Mileage, fuel level and condition are recorded at handover and at return. Same rule as with the customer's own vehicle: what is not documented did not happen."
+          },
+          {
+            "h2": "Real availability"
+          },
+          {
+            "p": "With the data in one place, «do we have a car for tomorrow?» has an answer without ringing anyone. And so does the uncomfortable question — what the fleet costs and how much it actually gets used: days out versus days idle, per vehicle."
+          },
+          {
+            "ul": [
+              "Who has each vehicle and since when.",
+              "Mileage and fuel at handover and return.",
+              "An alert when the repair was handed over and the courtesy car is still out.",
+              "Real fleet utilisation across the month."
+            ]
+          },
+          {
+            "p": "It is not the flashiest module, but it is usually the first one you notice in money."
+          }
+        ],
+        "alt": "Car keys held by a workshop employee"
+      },
+      "alt": "Llaves de un coche en la mano de una empleada del taller"
+    },
+    {
+      "slug": "la-pizarra-que-se-borro-un-lunes",
+      "fecha": "2026-10-29",
+      "modulo": "Seguimiento de estado",
+      "tipo": "historia",
+      "titulo": "La pizarra que se borró un lunes",
+      "resumen": "El taller de Ramón funcionaba con una pizarra blanca. Hasta que un lunes alguien apoyó la espalda en ella. Una historia sobre saber en qué fase está cada coche.",
+      "alt": "Dos mecánicos revisando un coche con un portátil y una carpeta",
+      "cuerpo": [
+        {
+          "p": "En el taller de Ramón había una pizarra blanca de dos metros junto a la oficina. Cada coche era una fila: matrícula, modelo, qué se le hacía y en qué punto estaba. Con rotuladores de cuatro colores. Ramón estaba orgulloso de ella. Era, en la práctica, el cerebro del taller."
+        },
+        {
+          "p": "Un lunes, un repartidor que traía piezas apoyó la espalda en la pizarra mientras esperaba una firma. Medio tablero se convirtió en una mancha azul. Siete coches perdieron su información de golpe."
+        },
+        {
+          "h2": "El sistema que funciona hasta que deja de funcionar"
+        },
+        {
+          "p": "La pizarra no es mala idea. Es visual, es rápida y todo el mundo la entiende. Por eso tantos talleres la usan. Pero tiene límites que se descubren de la peor manera: se borra, solo se ve si estás delante, depende de que alguien la actualice y no guarda historia. No sabes cuánto tiempo pasó un coche esperando una pieza ni cuándo salió de la cabina."
+        },
+        {
+          "p": "Y lo más importante: la pizarra no la ve el cliente, ni el encargado cuando está fuera, ni el dueño cuando quiere saber cómo va la semana."
+        },
+        {
+          "h2": "La misma idea, sin rotuladores"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, cada reparación avanza por fases que todo el equipo ve: recepción, peritaje, chapa, preparación, pintura, montaje, control de calidad y entrega. Mover un coche de fase es tocar un botón en la tablet o en el ordenador. No hay que escribir nada ni buscar un rotulador que pinte."
+        },
+        {
+          "p": "La vista general se parece mucho a la pizarra de Ramón, porque la pizarra tenía razón en lo esencial: ver todos los coches de un vistazo. La diferencia es que esta no se borra, se ve desde cualquier sitio y recuerda cuándo pasó cada cosa."
+        },
+        {
+          "cita": "La pizarra tenía razón en lo importante: todo el taller tiene que ver lo mismo."
+        },
+        {
+          "h2": "Lo que aparece cuando el estado queda registrado"
+        },
+        {
+          "p": "Cuando cada cambio de fase queda guardado, empiezan a verse cosas que antes eran sensaciones. Que los coches pasan demasiado tiempo esperando pieza. Que la cabina es el cuello de botella los jueves. Que un tipo de reparación siempre tarda más de lo que se presupuesta."
+        },
+        {
+          "p": "No hacen falta informes complicados. Basta con ver, coche a coche, cuánto tiempo estuvo en cada fase. Esa información sirve para presupuestar mejor, para dar fechas de entrega más realistas y para organizar el trabajo de la semana."
+        },
+        {
+          "h2": "Y el cliente lo ve a la vez"
+        },
+        {
+          "p": "Cada cambio de fase se refleja en el portal del cliente. Cuando el chapista termina y pasa el coche a preparación, el cliente lo ve. Nadie tiene que acordarse de llamarle. El mismo toque que informa al taller informa al cliente."
+        },
+        {
+          "p": "Ramón no tiró la pizarra. La usa ahora para apuntar los cumpleaños del equipo y el turno de la cafetera. Los coches viven en otro sitio, donde nadie puede borrarlos con la espalda."
+        }
+      ]
+    },
+    {
+      "slug": "portal-del-cliente-en-tiempo-real",
+      "fecha": "2026-10-27",
+      "modulo": "Portal del cliente",
+      "titulo": "El portal del cliente: la llamada que ya no entra",
+      "resumen": "Un enlace privado donde el cliente ve en qué fase está su coche, las fotos del avance y la fecha estimada. Sin app, sin registro y sin contraseñas.",
+      "cuerpo": [
+        {
+          "p": "El teléfono de recepción suena todo el día, y una buena parte de esas llamadas son la misma: «¿cómo va lo mío?». Son llamadas cortas, pero interrumpen justo a la persona que está atendiendo a alguien en el mostrador."
+        },
+        {
+          "h2": "Un enlace, nada más"
+        },
+        {
+          "p": "Cada reparación genera un enlace privado. El cliente lo abre en el móvil y ve la fase en la que está su vehículo, las fotos del avance y la fecha estimada de entrega. No hay que instalar nada, no hay que registrarse y no hay contraseña que recordar o perder."
+        },
+        {
+          "p": "Esa decisión de diseño es deliberada. Cualquier barrera —una app, un alta, una clave— convierte una herramienta útil en una que el cliente no usa, y entonces vuelve a llamar."
+        },
+        {
+          "h2": "Lo que el cliente ve y lo que no"
+        },
+        {
+          "p": "El portal muestra el estado del trabajo, no las tripas del taller. Fases, fotos del avance y fecha estimada; no costes internos, ni tiempos de cada operario, ni notas del equipo. La información que tranquiliza, sin la que genera preguntas que no tocan."
+        },
+        {
+          "h2": "El efecto medible"
+        },
+        {
+          "p": "Lo que los talleres notan primero es el descenso de llamadas entrantes. Lo que notan después es otra cosa: las reseñas mejoran. La queja habitual en las reseñas de un taller no es la calidad de la reparación, es la falta de información durante los días que el coche está dentro."
+        },
+        {
+          "p": "Informar bien no cuesta más trabajo si la información ya está en el sistema. Solo hay que dejar que el cliente la mire."
+        }
+      ],
+      "en": {
+        "modulo": "Customer portal",
+        "titulo": "The customer portal: the call that no longer comes in",
+        "resumen": "A private link where the customer sees which stage their car is at, the progress photos and the estimated date. No app, no sign-up and no passwords.",
+        "cuerpo": [
+          {
+            "p": "The front desk phone rings all day, and a good share of those calls are the same one: «how's mine doing?». They are short calls, but they interrupt precisely the person who is serving someone at the counter."
+          },
+          {
+            "h2": "A link, nothing more"
+          },
+          {
+            "p": "Every repair generates a private link. The customer opens it on their phone and sees the stage their vehicle is at, the progress photos and the estimated handover date. Nothing to install, no sign-up, and no password to remember or lose."
+          },
+          {
+            "p": "That design choice is deliberate. Any barrier — an app, a registration, a password — turns a useful tool into one the customer does not use, and then they go back to calling."
+          },
+          {
+            "h2": "What the customer sees and what they do not"
+          },
+          {
+            "p": "The portal shows the state of the work, not the shop's innards. Stages, progress photos and the estimated date; no internal costs, no per-technician times, no team notes. The information that reassures, without the information that raises questions that are none of their business."
+          },
+          {
+            "h2": "The measurable effect"
+          },
+          {
+            "p": "What shops notice first is the drop in incoming calls. What they notice afterwards is something else: the reviews improve. The usual complaint in a body shop's reviews is not the quality of the repair, it is the lack of information during the days the car is inside."
+          },
+          {
+            "p": "Keeping people informed costs no extra work if the information is already in the system. You just have to let the customer look at it."
+          }
+        ],
+        "alt": "Customer smiling at her phone next to her car"
+      },
+      "alt": "Clienta sonriendo mientras mira el móvil junto a su coche"
+    },
+    {
+      "slug": "el-parte-que-nadie-encontraba",
+      "fecha": "2026-10-22",
+      "modulo": "Recepción y firma digital",
+      "tipo": "historia",
+      "titulo": "El parte que nadie encontraba",
+      "resumen": "Una reclamación llega tres meses después. El parte de recepción firmado debería estar en una carpeta. La carpeta está. El parte, no.",
+      "alt": "Clienta sonriente firmando documentos en el taller junto al recepcionista",
+      "cuerpo": [
+        {
+          "p": "Tres meses después de entregar un Peugeot 308, llega un correo de su propietario. Dice que el taller le cambió unas llantas que no eran las originales y que el coche entró con un juego mejor. Quiere una compensación."
+        },
+        {
+          "p": "Luis, el dueño del taller, sabe que no es verdad. Recuerda el coche. Pero hace falta demostrarlo, y para eso está el parte de recepción firmado, donde se anotó todo. Va al archivador de octubre. Busca. Vuelve a buscar. El parte del 308 no está. Puede estar mal archivado, puede haberse ido entre otros papeles o puede haberse mojado aquel día que entró agua por la puerta del almacén."
+        },
+        {
+          "h2": "El papel aguanta mucho, menos cuando hace falta"
+        },
+        {
+          "p": "El parte de papel tiene una virtud: todo el mundo sabe usarlo. Pero tiene un problema enorme: solo vale si se encuentra, si se lee y si está completo. Y en un mostrador con prisa, los partes se rellenan rápido, con letra apresurada, y se archivan como se puede."
+        },
+        {
+          "p": "Luego llega el día en que de verdad hacen falta, casi siempre semanas o meses después, y la carpeta no siempre está a la altura."
+        },
+        {
+          "h2": "Firmar en la tablet y olvidarse del archivador"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, la recepción se hace en una tablet o en el móvil del taller. Se busca o se da de alta el vehículo por matrícula, se completan los datos del cliente y, si la hay, de la aseguradora, se marcan los daños sobre el esquema, se hacen las fotos de entrada y se anota lo que se le va a hacer."
+        },
+        {
+          "p": "Al final, el cliente lo revisa en la pantalla y firma con el dedo. La firma queda unida a ese parte concreto, con su fecha y su hora, y el documento se guarda en la ficha del vehículo. No hay que imprimir, archivar ni escanear nada."
+        },
+        {
+          "cita": "El mejor archivador es el que no hay que abrir."
+        },
+        {
+          "h2": "La misma reclamación, con el parte digital"
+        },
+        {
+          "p": "Llega el correo del 308. Luis busca la matrícula. En diez segundos tiene delante el parte de recepción: datos del cliente, esquema de daños, la anotación «llantas de 16 pulgadas con desgaste en el bordillo delantero derecho», cuatro fotos de las llantas y la firma del propietario con fecha y hora."
+        },
+        {
+          "p": "Luis responde con educación, adjunta el parte y las fotos y la reclamación se cierra ese mismo día. Sin abogados, sin discusiones y sin regalar un juego de llantas."
+        },
+        {
+          "h2": "Más rápido también para el cliente"
+        },
+        {
+          "p": "Hay quien piensa que una recepción digital tiene que ser más lenta. Es al revés: el vehículo se da de alta por matrícula, los datos de un cliente que ya vino otra vez aparecen solos y no hay que copiar nada a mano en el ordenador después. Lo que antes se hacía dos veces, en papel y luego en el sistema, ahora se hace una."
+        },
+        {
+          "p": "Y el cliente se va con una copia y con el enlace del portal para seguir su reparación. Empieza la relación con el taller con algo que transmite orden: todo queda por escrito y a la vista."
+        }
+      ]
+    },
+    {
+      "slug": "asistente-de-ia-por-voz-y-chat",
+      "fecha": "2026-10-20",
+      "modulo": "Asistente de IA",
+      "titulo": "Preguntar por un coche sin soltar la pistola de pintura",
+      "resumen": "Un asistente al que se le habla: en qué fase está una matrícula, qué queda pendiente hoy, redactar el parte de recepción o resumir la orden de trabajo.",
+      "cuerpo": [
+        {
+          "p": "En un taller casi nunca se tienen las manos libres. Esa es la razón por la que mucha información acaba sin registrarse: el momento de anotarla es justo el momento en que es imposible escribir."
+        },
+        {
+          "h2": "Hablar en vez de teclear"
+        },
+        {
+          "p": "El asistente responde por voz o por chat. «¿Cómo va el 1234 ABC?» devuelve la fase, quién lo lleva y la fecha prevista. «¿Qué entregas hay mañana?» devuelve la lista. Son preguntas que hoy se resuelven interrumpiendo a alguien."
+        },
+        {
+          "p": "También trabaja en sentido contrario: dicta el parte de recepción mientras miras el coche y el asistente lo redacta, o pide un resumen de la orden de trabajo para pasárselo al perito sin releer veinte entradas."
+        },
+        {
+          "h2": "Incluido, no como extra"
+        },
+        {
+          "p": "Aquí hay una diferencia con buena parte del mercado, que vende el asistente como módulo aparte. Va incluido en el plan. Y si prefieres usar tu propia clave de un proveedor de IA, también puedes hacerlo sin coste añadido."
+        },
+        {
+          "h2": "Lo que conviene no esperar"
+        },
+        {
+          "p": "Un asistente no decide por el taller ni sustituye el criterio de un chapista. Lo que hace bien es quitar fricción: consultar sin parar, registrar sin teclear y resumir lo que ya está escrito. Prometer más que eso sería vender humo, y en un taller el humo se detecta rápido."
+        }
+      ],
+      "en": {
+        "modulo": "AI assistant",
+        "titulo": "Asking about a car without putting down the spray gun",
+        "resumen": "An assistant you talk to: which stage a plate is at, what is due today, drafting the check-in form or summarising the work order.",
+        "cuerpo": [
+          {
+            "p": "In a body shop your hands are almost never free. That is the reason a lot of information never gets recorded: the moment to note it down is precisely the moment when writing is impossible."
+          },
+          {
+            "h2": "Speaking instead of typing"
+          },
+          {
+            "p": "The assistant answers by voice or by chat. «How's 1234 ABC doing?» returns the stage, who has it and the expected date. «What handovers are there tomorrow?» returns the list. These are questions that today get answered by interrupting somebody."
+          },
+          {
+            "p": "It also works the other way: dictate the check-in while you look at the car and the assistant writes it up, or ask for a summary of the work order to pass to the assessor without rereading twenty entries."
+          },
+          {
+            "h2": "Included, not an add-on"
+          },
+          {
+            "p": "This is a difference with much of the market, which sells the assistant as a separate module. It comes with the plan. And if you would rather use your own key from an AI provider, you can do that at no extra cost."
+          },
+          {
+            "h2": "What not to expect"
+          },
+          {
+            "p": "An assistant does not decide for the shop and does not replace a panel beater's judgement. What it does well is remove friction: checking without stopping, recording without typing and summarising what is already written. Promising more than that would be selling smoke, and in a body shop smoke gets spotted fast."
+          }
+        ],
+        "alt": "Mechanic talking on the phone in the workshop"
+      },
+      "alt": "Mecánico hablando por teléfono en el taller"
+    },
+    {
+      "slug": "esperando-la-pieza",
+      "fecha": "2026-10-15",
+      "modulo": "Taller mecánico",
+      "tipo": "historia",
+      "titulo": "Esperando la pieza",
+      "resumen": "En un taller mecánico, la frase que más se repite no es «está listo». Es «estamos esperando la pieza». La historia de cómo decirla una sola vez.",
+      "alt": "Mecánica revisando piezas de recambio sobre el banco de trabajo",
+      "cuerpo": [
+        {
+          "p": "Elena es mecánica y le encanta su trabajo, salvo por una frase. Una frase que dice diez, quince, veinte veces por semana: «Estamos esperando la pieza». Al cliente del Focus con el embrague, al de la furgoneta con la bomba de agua y a la señora del Toyota con el sensor de la caja de cambios."
+        },
+        {
+          "p": "Cada vez que la dice, el cliente pregunta lo mismo: «¿Y cuándo llega?». Y Elena tiene que ir a mirar el pedido, llamar al proveedor o preguntar en la oficina. Luego, cuando la pieza llega, alguien tiene que acordarse de avisar al cliente. A veces nadie se acuerda y el coche pasa un día más parado sin necesidad."
+        },
+        {
+          "h2": "El tiempo muerto que nadie ve"
+        },
+        {
+          "p": "En mecánica, buena parte del tiempo que un coche pasa en el taller no se está trabajando en él: está esperando. Una pieza, una autorización, una respuesta del cliente sobre un presupuesto ampliado. Esos tiempos muertos son los que más frustran al cliente, porque desde fuera parece que no se hace nada."
+        },
+        {
+          "p": "Y lo peor no es la espera en sí, que muchas veces es inevitable. Lo peor es la incertidumbre: no saber si el coche está parado, cuándo cambiará eso ni si alguien se acuerda de él."
+        },
+        {
+          "h2": "Un estado que dice la verdad"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, «esperando pieza» es una fase más del seguimiento, igual que «en reparación» o «listo para entregar». Cuando Elena pide el recambio, mueve el coche a esa fase y puede anotar qué pieza es y cuándo se espera. Le lleva unos segundos."
+        },
+        {
+          "p": "Desde ese momento, todo el taller sabe que ese coche está parado y por qué. Y el cliente, desde su portal, ve exactamente lo mismo: **Esperando pieza**, con la fecha estimada de llegada."
+        },
+        {
+          "cita": "La espera se tolera mucho mejor cuando se ve."
+        },
+        {
+          "h2": "Cuando llega la pieza"
+        },
+        {
+          "p": "El repartidor deja la caja. Elena cambia el estado a «en reparación» y el cliente lo ve en su portal sin que nadie tenga que llamarle. Si la pieza se retrasa, se actualiza la fecha estimada y el cliente se entera antes de tener que preguntar."
+        },
+        {
+          "p": "Elena sigue diciendo «estamos esperando la pieza», pero ya no veinte veces por semana. Lo dice cuando un cliente quiere hablar con ella, no para leerle en voz alta un estado que podía consultar él mismo."
+        },
+        {
+          "h2": "También sirve para mejorar"
+        },
+        {
+          "p": "Cuando las esperas quedan registradas, el taller descubre cosas útiles: qué proveedor tarda más de lo que promete, qué piezas conviene tener en stock porque se piden cada semana y cuánto tiempo pierde de media un coche por falta de recambio. Con esos datos se negocia mejor y se planifica mejor."
+        },
+        {
+          "p": "Aunque el nombre diga «chapa y pintura», el ciclo de una reparación mecánica es el mismo: entra un coche, se diagnostica, se repara, se espera alguna pieza y se entrega. Y el cliente quiere lo mismo: saber cómo va su coche sin tener que perseguir a nadie."
+        }
+      ]
+    },
+    {
+      "slug": "entrega-y-cierre-del-expediente",
+      "fecha": "2026-10-13",
+      "modulo": "Entrega y cierre",
+      "titulo": "La entrega: cerrar el expediente para que sirva dentro de dos años",
+      "resumen": "Checklist final, conformidad firmada y un expediente que se archiva completo. El momento en que el trabajo deja de ser una reparación y pasa a ser una prueba.",
+      "cuerpo": [
+        {
+          "p": "La entrega se trata como un trámite: se avisa, el cliente viene, paga y se lleva el coche. Pero es el último momento en que se puede documentar algo, y el primero al que se vuelve cuando aparece un problema meses después."
+        },
+        {
+          "h2": "Checklist antes de dar la llave"
+        },
+        {
+          "p": "El cierre pasa por una lista de comprobación: que la reparación está completa, que el vehículo está limpio, que se han devuelto las pertenencias, que el coche de cortesía ha vuelto y que la documentación está en regla. Es sencilla y evita la mayoría de las llamadas del día siguiente."
+        },
+        {
+          "h2": "Conformidad firmada"
+        },
+        {
+          "p": "El cliente firma la conformidad con la misma lógica que en la recepción: la firma va unida a la fecha y al expediente concreto. Con eso, el ciclo queda cerrado por los dos extremos — se sabe en qué estado entró el vehículo y en qué estado salió, y ambas cosas están firmadas."
+        },
+        {
+          "h2": "Para qué sirve el archivo"
+        },
+        {
+          "p": "Un expediente cerrado reúne el parte de entrada, los daños marcados, las fotos de cada fase, el histórico de estados, el vehículo de cortesía si lo hubo y la conformidad final. Dentro de dos años, ante una reclamación o una garantía, es la diferencia entre reconstruir lo que pasó y simplemente enseñarlo."
+        },
+        {
+          "p": "Es también lo que convierte el trabajo de documentar en algo que compensa: no se documenta por burocracia, se documenta para tener con qué responder."
+        }
+      ],
+      "en": {
+        "modulo": "Handover",
+        "titulo": "Handover: closing the file so it still works two years from now",
+        "resumen": "Final checklist, signed acceptance and a file archived complete. The moment the work stops being a repair and becomes evidence.",
+        "cuerpo": [
+          {
+            "p": "Handover gets treated as a formality: you call, the customer comes, pays and drives off. But it is the last moment anything can be documented, and the first one you go back to when a problem turns up months later."
+          },
+          {
+            "h2": "A checklist before handing over the key"
+          },
+          {
+            "p": "Closing runs through a checklist: the repair is complete, the vehicle is clean, belongings have been returned, the courtesy car is back and the paperwork is in order. It is simple and it prevents most of the next-day phone calls."
+          },
+          {
+            "h2": "Signed acceptance"
+          },
+          {
+            "p": "The customer signs their acceptance on the same logic as at check-in: the signature is bound to the date and to the specific file. With that, the cycle is closed at both ends — you know what condition the vehicle came in and what condition it left in, and both are signed."
+          },
+          {
+            "h2": "What the archive is for"
+          },
+          {
+            "p": "A closed file brings together the check-in form, the damage marked, the photos from every stage, the history of stages, the courtesy vehicle if there was one and the final acceptance. Two years on, facing a claim or a warranty, that is the difference between reconstructing what happened and simply showing it."
+          },
+          {
+            "p": "It is also what makes documenting worth the effort: you do not document out of bureaucracy, you document so you have something to answer with."
+          }
+        ],
+        "alt": "Mechanic handing the keys to a couple"
+      },
+      "alt": "Mecánico entregando las llaves a una pareja"
+    },
+    {
+      "slug": "la-entrega-del-viernes-a-las-siete",
+      "fecha": "2026-10-08",
+      "modulo": "Entrega y cierre",
+      "tipo": "historia",
+      "titulo": "La entrega del viernes a las siete",
+      "resumen": "Viernes, 19:00. Tres clientes recogen su coche a la vez y el taller quiere cerrar. La historia de una entrega sin olvidos.",
+      "alt": "Mecánico sonriente entregando las llaves del coche a un cliente",
+      "cuerpo": [
+        {
+          "p": "Los viernes por la tarde en un taller tienen algo de estación de tren. Todo el mundo quiere su coche para el fin de semana y casi todos llegan a la vez, entre las seis y media y las siete. Sara, que lleva el mostrador, atiende a tres clientes al mismo tiempo mientras el resto del equipo recoge."
+        },
+        {
+          "p": "Con las prisas pasan cosas. Una llave de repuesto que se queda en el cajón. Un cliente que se va sin firmar la conformidad. Unos tapacubos que no se han vuelto a montar. O una factura que sale sin un concepto que el cliente había autorizado por teléfono."
+        },
+        {
+          "h2": "El final también cuenta"
+        },
+        {
+          "p": "Se habla mucho de la recepción porque es el primer contacto. Pero la entrega es lo último que el cliente recuerda, y una entrega desordenada puede estropear una reparación perfecta. Además, la entrega cierra el expediente: si ahí no queda todo registrado, cualquier reclamación posterior vuelve a ser palabra contra palabra."
+        },
+        {
+          "h2": "Una lista que no depende de la memoria"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, la entrega tiene su propio checklist: revisión final del trabajo, limpieza, objetos personales del cliente, llaves, documentación, coche de cortesía devuelto si lo había y lo que cada taller quiera añadir. Se va marcando en la tablet mientras se prepara el coche."
+        },
+        {
+          "p": "Cuando el cliente llega, se le enseña el trabajo y, si quiere, las fotos del antes y el después. Revisa el coche, firma su conformidad en la pantalla y se va. El expediente queda cerrado con todo dentro: recepción, daños, fotos del proceso, cortesía, entrega y firma."
+        },
+        {
+          "cita": "Una buena entrega es la que no deja nada pendiente, ni en el coche ni en el expediente."
+        },
+        {
+          "h2": "El mismo viernes, con el checklist"
+        },
+        {
+          "p": "Son las 18:50 y llegan los tres clientes. Los coches ya están preparados porque el checklist se ha ido completando durante la tarde, a medida que cada coche quedaba listo. Sara no tiene que recordar nada: la tablet le muestra qué falta en cada uno. En el segundo coche aparece un aviso: la llave de repuesto sigue marcada como «en taller». Sara la busca, la entrega y lo marca."
+        },
+        {
+          "p": "A las 19:12 el último cliente sale por la puerta con su coche, su factura y su firma registrada. A las 19:15, el taller cierra."
+        },
+        {
+          "h2": "Y lo que viene después"
+        },
+        {
+          "p": "Un expediente bien cerrado no se olvida en un cajón. Si el cliente vuelve dentro de un año con otro golpe, su historial está ahí: qué se le hizo, cuándo y cómo quedó. Si hay una reclamación por una garantía de pintura, están las fotos de cómo salió el coche y su firma de conformidad."
+        },
+        {
+          "p": "Cerrar bien es tan importante como empezar bien. Y cuando el sistema guía la entrega, cerrar bien deja de depender de lo cansado que esté el equipo un viernes a las siete."
+        }
+      ]
+    },
+    {
+      "slug": "dos-talleres-una-sola-pantalla",
+      "fecha": "2026-10-01",
+      "modulo": "Varias sedes",
+      "tipo": "historia",
+      "titulo": "Dos talleres, una sola pantalla",
+      "resumen": "Cuando Jorge abrió su segundo taller, ganó clientes y perdió la vista de conjunto. La historia de cómo recuperarla sin pasar el día en el coche.",
+      "alt": "Responsable del taller y mecánico revisando información en una tablet",
+      "cuerpo": [
+        {
+          "p": "Jorge tenía un taller que funcionaba bien. Tan bien que, hace dos años, abrió otro al otro lado de la ciudad. Más clientes, más facturación y más equipo. Y también un problema que no había previsto: dejó de saber qué pasaba en su propio negocio."
+        },
+        {
+          "p": "Por las mañanas estaba en un taller y por las tardes, en el otro. Lo que ocurría en el que no pisaba lo sabía por llamadas y mensajes. «¿Cuántos coches tenéis?» «¿Ha llegado el perito?» «¿Tenéis algún coche de cortesía libre? Que aquí no nos queda ninguno.» Pasaba más tiempo al teléfono y en el coche que dirigiendo."
+        },
+        {
+          "h2": "Cada taller, su propia isla"
+        },
+        {
+          "p": "Lo habitual cuando un taller crece es que cada sede acabe funcionando a su manera: su propia hoja de cálculo, su propio archivador y su propio sistema de avisos. Funciona dentro de cada taller, pero desde arriba no se ve nada en conjunto. Comparar, mover recursos o detectar un problema a tiempo se vuelve muy difícil."
+        },
+        {
+          "h2": "Lo de cada taller, aislado; lo del grupo, a la vista"
+        },
+        {
+          "p": "Taller de Chapa y Pintura está pensado para funcionar con varias empresas y sedes. Cada taller trabaja en su propia instancia, con sus clientes, sus vehículos y su equipo, sin mezclarse con los demás. El personal de un taller ve lo suyo y nada más."
+        },
+        {
+          "p": "Pero quien dirige el grupo tiene además una vista consolidada: cuántos coches hay en cada sede y en qué fase, qué coches de cortesía están libres en cada una y qué entregas hay previstas para hoy y mañana. Todo en la misma pantalla, desde cualquier sitio."
+        },
+        {
+          "cita": "Crecer debería significar más trabajo para el taller, no más llamadas para el dueño."
+        },
+        {
+          "h2": "Un martes cualquiera, con la vista de grupo"
+        },
+        {
+          "p": "Jorge abre la tablet a las ocho de la mañana, desde casa. En el taller norte hay catorce coches y la cabina va justa. En el sur hay nueve y uno de los pintores tiene poca carga. Llama al encargado del norte y le propone mandar al sur dos coches que todavía no han entrado en pintura. Diez minutos y la semana queda equilibrada."
+        },
+        {
+          "p": "A media mañana ve que el norte se ha quedado sin coches de cortesía y el sur tiene dos libres. Uno cambia de sede ese mismo día. Antes, eso lo habría sabido cuando un cliente ya se hubiera quedado sin coche."
+        },
+        {
+          "h2": "Con la marca de cada taller"
+        },
+        {
+          "p": "Hay grupos en los que cada taller mantiene su propia marca, porque así lo conocen sus clientes. El portal del cliente puede llevar la marca de cada taller, de modo que el cliente ve el nombre y el logotipo del taller que conoce, aunque por detrás todo funcione en el mismo sistema."
+        },
+        {
+          "p": "Jorge sigue repartiendo su tiempo entre los dos talleres. La diferencia es que ahora, cuando llega a uno, ya sabe lo que se va a encontrar."
+        }
+      ]
+    },
+    {
+      "slug": "el-primer-dia-de-lucia",
+      "fecha": "2026-09-24",
+      "modulo": "Equipo",
+      "tipo": "historia",
+      "titulo": "El primer día de Lucía",
+      "resumen": "Lucía empieza las prácticas en el taller. Le dan un mono, unas botas y una pregunta: «¿Le damos usuario?». Una historia sobre por qué esa pregunta no debería existir.",
+      "alt": "Joven mecánica en prácticas en el taller",
+      "cuerpo": [
+        {
+          "p": "Lucía tiene diecinueve años, acaba de terminar el ciclo de carrocería y hoy empieza las prácticas. Le dan un mono, unas botas de seguridad y un sitio en la taquilla. Y, mientras se cambia, en la oficina se produce una conversación que se repite en muchos talleres:"
+        },
+        {
+          "p": "—¿Le damos usuario en el programa?"
+        },
+        {
+          "p": "—¿Cuánto cuesta otro usuario?"
+        },
+        {
+          "p": "—Creo que treinta y tantos al mes."
+        },
+        {
+          "p": "—Bah, para unas prácticas… que use el de Manolo."
+        },
+        {
+          "h2": "El usuario compartido y sus consecuencias"
+        },
+        {
+          "p": "Parece una decisión sin importancia, pero tiene consecuencias. Lucía no podrá registrar lo que hace con su nombre: todo lo que haga aparecerá como si lo hubiera hecho Manolo. Si algo sale mal, no se sabrá quién lo hizo. Si sale bien, tampoco. Y, en la práctica, como no tiene usuario propio, Lucía no hará fotos, no cambiará estados ni registrará nada. Se limitará a hacer lo que le digan, y la información volverá a pasar de boca en boca."
+        },
+        {
+          "p": "Lo mismo pasa con el ayudante que viene los sábados, con el administrativo a media jornada o con el chapista que solo necesita mover coches de fase. Cuando cada usuario cuesta dinero, el taller raciona los usuarios. Y cuando se racionan los usuarios, se raciona la información."
+        },
+        {
+          "h2": "Una cuota por taller, no por persona"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, la cuota es plana por taller y los usuarios son ilimitados. Recepción, chapistas, pintores, mecánicos, administración, aprendices y el ayudante de los sábados: todos con su usuario, sin que la factura cambie."
+        },
+        {
+          "p": "Cada persona ve y hace lo que le corresponde. Lucía puede hacer fotos del proceso, mover un coche de fase cuando termina su parte y consultar qué tiene asignado. Lo que haga quedará registrado con su nombre."
+        },
+        {
+          "cita": "Si cada usuario cuesta dinero, el taller acaba ahorrando en información."
+        },
+        {
+          "h2": "El primer día, con su propio usuario"
+        },
+        {
+          "p": "A las nueve, Paco le da a Lucía acceso desde su móvil. Le enseña tres cosas: cómo ver los coches que tiene asignados, cómo hacer fotos dentro de una orden y cómo marcar que ha terminado una fase. Le lleva diez minutos. No hace falta un curso: está pensado para que lo use alguien que tiene las manos ocupadas y poco tiempo."
+        },
+        {
+          "p": "A mediodía, Lucía ya ha documentado el desmontaje de un paragolpes con seis fotos que el cliente podrá ver en su portal. Por la tarde, el jefe de taller revisa lo que ha hecho y ve su nombre en cada paso. Al terminar las prácticas, tendrá un historial de trabajo real que nadie podrá discutirle."
+        },
+        {
+          "h2": "Un equipo que se ve entero"
+        },
+        {
+          "p": "Cuando todo el equipo usa el sistema, el taller funciona con datos completos y no con la mitad. Y el dueño deja de hacer cuentas cada vez que entra alguien nuevo."
+        }
+      ]
+    },
+    {
+      "slug": "el-perito-llega-a-las-once",
+      "fecha": "2026-09-17",
+      "modulo": "Peritaje de daños",
+      "tipo": "historia",
+      "titulo": "El perito llega a las once",
+      "resumen": "Hay visita del perito y el expediente del coche está repartido entre un archivador, dos móviles y un correo. La historia de una mañana que podía haber sido más tranquila.",
+      "alt": "Dos profesionales del taller revisando una pieza del coche",
+      "cuerpo": [
+        {
+          "p": "Miércoles, 10:15. Hay visita del perito de una aseguradora a las once para valorar un siniestro: un Qashqai con la parte delantera muy tocada. Carmen, la encargada, empieza a preparar lo que el perito va a pedir. El parte de recepción, en el archivador. Las fotos de entrada, en el móvil de Óscar. Las fotos del desmontaje, en el móvil de Toni. El presupuesto, en el ordenador. Y el correo de la aseguradora con el número de siniestro, en algún sitio de la bandeja de entrada."
+        },
+        {
+          "p": "A las 10:58 Carmen ha conseguido juntarlo casi todo. Le faltan dos fotos del desmontaje porque Toni está debajo de otro coche y no puede soltar lo que tiene entre manos."
+        },
+        {
+          "h2": "La visita que pone a prueba el orden del taller"
+        },
+        {
+          "p": "El peritaje es uno de los momentos más delicados de una reparación con seguro. De lo que el perito vea y valore depende lo que se repara, lo que se paga y cuánto tarda todo. Un expediente incompleto o desordenado se traduce en idas y vueltas, en una segunda visita o en una valoración más corta de lo que la reparación necesita."
+        },
+        {
+          "p": "Y casi nunca falta información. Lo que falta es tenerla toda en el mismo sitio en el momento en que llega el perito."
+        },
+        {
+          "h2": "Todo el expediente en una sola ficha"
+        },
+        {
+          "p": "En Taller de Chapa y Pintura, todo lo que tiene que ver con una reparación vive en su orden de trabajo: datos del cliente y de la aseguradora, parte de recepción firmado, esquema de daños, fotos y vídeos de cada fase, notas del equipo y, si lo hay, el coche de cortesía asignado."
+        },
+        {
+          "p": "Nadie tiene que recopilar nada porque nada se ha separado nunca. Cada foto que hizo Óscar en la recepción y cada foto que hizo Toni durante el desmontaje están ya en la ficha del Qashqai, ordenadas y con su fecha."
+        },
+        {
+          "cita": "Preparar la visita del perito debería ser abrir una ficha, no organizar una búsqueda."
+        },
+        {
+          "h2": "El mismo miércoles, con el expediente completo"
+        },
+        {
+          "p": "A las once llega el perito. Carmen le recibe con la tablet en la mano y abre la orden del Qashqai. Le muestra el esquema de daños firmado el día de la entrada, las fotos del estado inicial y las del desmontaje, donde se ven los daños ocultos del frontal que no eran visibles desde fuera."
+        },
+        {
+          "p": "El perito revisa, hace sus preguntas y toma sus notas. Si necesita alguna foto, se la envían en el momento. A las once y veinte, la visita ha terminado. Toni no ha tenido que salir de debajo del otro coche."
+        },
+        {
+          "h2": "Mejor para todos, también para el cliente"
+        },
+        {
+          "p": "Un peritaje ágil significa una autorización más rápida y, por tanto, un coche que se repara antes. El cliente, que ve en su portal que su coche ha pasado de «peritaje» a «chapa», nota la diferencia aunque no sepa todo lo que ha pasado por detrás."
+        },
+        {
+          "p": "Y el perito, que visita muchos talleres, también la nota. Un taller que tiene sus expedientes en orden es un taller con el que da gusto trabajar."
+        }
+      ]
+    }
+  ]
+}
